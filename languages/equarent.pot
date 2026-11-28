@@ -1,0 +1,3274 @@
+# Copyright (C) 2026 EquaDev
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EquaRent 1.0.29\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/equarent\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T09:22:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: equarent\n"
+
+#. Plugin Name of the plugin
+#: equarent.php
+#: admin/class-equarent-admin.php:62
+msgid "EquaRent"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: equarent.php
+msgid "https://equasuite.equadev.fr/shop/equarent"
+msgstr ""
+
+#. Description of the plugin
+#: equarent.php
+msgid "Build the complete website of your holiday rental and take direct, Stripe-paid bookings, kept in sync with the OTA calendars (iCal)."
+msgstr ""
+
+#. Author of the plugin
+#: equarent.php
+msgid "EquaDev"
+msgstr ""
+
+#. Author URI of the plugin
+#: equarent.php
+msgid "https://equasuite.equadev.fr"
+msgstr ""
+
+#: admin/class-equarent-admin.php:63
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-equarent-admin.php:64
+#: admin/views/reservations.php:48
+msgid "Reservations"
+msgstr ""
+
+#: admin/class-equarent-admin.php:65
+#: admin/views/help-content.php:65
+#: admin/views/reviews.php:38
+msgid "Reviews"
+msgstr ""
+
+#: admin/class-equarent-admin.php:66
+msgid "Calendar"
+msgstr ""
+
+#: admin/class-equarent-admin.php:67
+msgid "My property"
+msgstr ""
+
+#: admin/class-equarent-admin.php:68
+#: admin/views/help-content.php:29
+msgid "Pricing"
+msgstr ""
+
+#: admin/class-equarent-admin.php:69
+msgid "Channels"
+msgstr ""
+
+#: admin/class-equarent-admin.php:70
+#: admin/views/layout.php:16
+msgid "Site layout"
+msgstr ""
+
+#: admin/class-equarent-admin.php:71
+#: admin/views/footer.php:107
+msgid "Footer"
+msgstr ""
+
+#: admin/class-equarent-admin.php:72
+msgid "Appearance"
+msgstr ""
+
+#: admin/class-equarent-admin.php:73
+#: admin/views/help-content.php:77
+#: admin/views/seo.php:19
+msgid "SEO"
+msgstr ""
+
+#: admin/class-equarent-admin.php:74
+#: admin/views/legal.php:17
+msgid "Legal pages"
+msgstr ""
+
+#: admin/class-equarent-admin.php:75
+#: admin/views/help.php:18
+msgid "Help"
+msgstr ""
+
+#: admin/class-equarent-admin.php:76
+#: admin/class-equarent-admin.php:1765
+#: admin/views/reviews.php:47
+msgid "Settings"
+msgstr ""
+
+#: admin/class-equarent-admin.php:79
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/class-equarent-admin.php:104
+#: admin/views/settings-payments.php:48
+msgid "Set your encryption key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:105
+msgid "No encryption key is configured, so payment secrets are not encrypted at rest."
+msgstr ""
+
+#: admin/class-equarent-admin.php:106
+msgid "Generate it in Settings"
+msgstr ""
+
+#: admin/class-equarent-admin.php:114
+msgid "Back up your encryption key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:115
+msgid "You have not backed up your encryption key yet. If it were lost, your encrypted payment secrets could not be read. Save a copy off-site now — it takes a few seconds."
+msgstr ""
+
+#: admin/class-equarent-admin.php:119
+msgid "Download the backup now"
+msgstr ""
+
+#: admin/class-equarent-admin.php:123
+msgid "Remind me later"
+msgstr ""
+
+#: admin/class-equarent-admin.php:144
+#: admin/class-equarent-admin.php:161
+#: admin/class-equarent-admin.php:190
+#: admin/class-equarent-admin.php:208
+#: admin/class-equarent-admin.php:242
+#: admin/class-equarent-admin.php:265
+#: admin/class-equarent-admin.php:577
+#: admin/class-equarent-admin.php:914
+#: admin/class-equarent-admin.php:994
+#: admin/class-equarent-admin.php:1011
+#: admin/class-equarent-admin.php:1022
+#: admin/class-equarent-admin.php:1031
+#: admin/class-equarent-admin.php:1074
+#: admin/class-equarent-admin.php:1139
+#: admin/class-equarent-admin.php:1161
+#: admin/class-equarent-admin.php:1186
+#: admin/class-equarent-admin.php:1233
+#: admin/class-equarent-admin.php:1250
+#: admin/class-equarent-admin.php:1302
+#: admin/class-equarent-admin.php:1343
+#: admin/class-equarent-admin.php:1406
+#: admin/class-equarent-admin.php:1433
+#: admin/class-equarent-admin.php:1489
+#: admin/class-equarent-admin.php:1515
+#: admin/class-equarent-admin.php:1525
+#: admin/class-equarent-admin.php:1536
+#: admin/class-equarent-admin.php:1580
+#: admin/class-equarent-admin.php:1604
+#: admin/class-equarent-admin.php:1626
+#: admin/class-equarent-admin.php:1641
+#: admin/class-equarent-admin.php:1674
+#: admin/class-equarent-admin.php:1813
+#: includes/class-equarent-content.php:320
+#: includes/class-equarent-content.php:338
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: admin/class-equarent-admin.php:326
+msgid "Your encryption key is ready"
+msgstr ""
+
+#: admin/class-equarent-admin.php:327
+msgid "This key encrypts your payment secrets. For security it must live in your site’s wp-config.php file — never in the database. Choose one of the two options below."
+msgstr ""
+
+#: admin/class-equarent-admin.php:330
+msgid "① Add it yourself (recommended)"
+msgstr ""
+
+#: admin/class-equarent-admin.php:331
+msgid "Copy this line into the wp-config.php file of your WordPress hosting, just before the line “/* That’s all, stop editing! */”:"
+msgstr ""
+
+#: admin/class-equarent-admin.php:333
+msgid "Not sure how? wp-config.php sits at the root of your WordPress site. Open it with your host’s file manager or over SFTP, paste the line, and save."
+msgstr ""
+
+#: admin/class-equarent-admin.php:337
+msgid "② Let EquaRent add it for you"
+msgstr ""
+
+#: admin/class-equarent-admin.php:338
+msgid "Prefer not to edit files yourself? EquaRent can write this single line into wp-config.php for you. It writes only this line, only when you tick the box and click the button below, and never at any other time."
+msgstr ""
+
+#: admin/class-equarent-admin.php:342
+msgid "I confirm I want EquaRent to write the encryption key into my wp-config.php."
+msgstr ""
+
+#: admin/class-equarent-admin.php:343
+msgid "Write the key to wp-config.php"
+msgstr ""
+
+#: admin/class-equarent-admin.php:345
+msgid "wp-config.php is not writable on your server, so EquaRent cannot add the line for you — please use option ① above."
+msgstr ""
+
+#: admin/class-equarent-admin.php:348
+#: admin/class-equarent-admin.php:360
+msgid "Keep this key safe."
+msgstr ""
+
+#: admin/class-equarent-admin.php:348
+msgid "It is shown only on this screen and is not stored anywhere by EquaRent. Once the line is in place, reload Settings and download a backup."
+msgstr ""
+
+#: admin/class-equarent-admin.php:349
+msgid "I’m done — reload Settings"
+msgstr ""
+
+#: admin/class-equarent-admin.php:351
+msgid "Encryption key — setup"
+msgstr ""
+
+#: admin/class-equarent-admin.php:357
+msgid "Finish setting your encryption key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:358
+msgid "Add this line to your wp-config.php, just before “/* That’s all, stop editing! */”, then reload Settings. (EquaRent did not write the file — either it is not writable, or the one-click write did not complete.)"
+msgstr ""
+
+#: admin/class-equarent-admin.php:360
+msgid "It is shown only on this screen and is not stored anywhere by EquaRent."
+msgstr ""
+
+#: admin/class-equarent-admin.php:361
+msgid "I have added it — reload"
+msgstr ""
+
+#: admin/class-equarent-admin.php:362
+msgid "Encryption key — manual step"
+msgstr ""
+
+#: admin/class-equarent-admin.php:368
+msgid "Replace your encryption key?"
+msgstr ""
+
+#: admin/class-equarent-admin.php:369
+msgid "Warning:"
+msgstr ""
+
+#: admin/class-equarent-admin.php:369
+msgid "the imported key is different from the active one. Replacing it makes any secrets encrypted with the current key unreadable. Download your current key first (button below)."
+msgstr ""
+
+#: admin/class-equarent-admin.php:371
+msgid "This backup was exported from a different site."
+msgstr ""
+
+#: admin/class-equarent-admin.php:373
+msgid "If wp-config.php is writable, confirming replaces the EQUARENT_KEK line in your wp-config.php in a single write (direct filesystem method only, no temporary file); if it is not writable, EquaRent shows you the exact line to paste yourself."
+msgstr ""
+
+#: admin/class-equarent-admin.php:377
+msgid "Download my current key first"
+msgstr ""
+
+#. translators: %s: the confirmation word to type.
+#: admin/class-equarent-admin.php:382
+#, php-format
+msgid "Type %s to confirm:"
+msgstr ""
+
+#: admin/class-equarent-admin.php:383
+msgid "Replace the key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:384
+#: admin/views/reservations.php:101
+#: includes/class-equarent-sections.php:546
+msgid "Cancel"
+msgstr ""
+
+#: admin/class-equarent-admin.php:385
+msgid "Replace encryption key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:402
+msgid "Preview unavailable."
+msgstr ""
+
+#: admin/class-equarent-admin.php:403
+#: admin/views/appearance.php:62
+msgid "Logo"
+msgstr ""
+
+#: admin/class-equarent-admin.php:404
+#: admin/views/listing.php:59
+#: admin/views/listing.php:160
+msgid "Photos"
+msgstr ""
+
+#: admin/class-equarent-admin.php:405
+msgid "Image"
+msgstr ""
+
+#: admin/class-equarent-admin.php:406
+#: admin/views/footer.php:65
+msgid "Footer image"
+msgstr ""
+
+#: admin/class-equarent-admin.php:407
+msgid "Use this image"
+msgstr ""
+
+#: admin/class-equarent-admin.php:408
+msgid "Add to gallery"
+msgstr ""
+
+#: admin/class-equarent-admin.php:409
+#: admin/class-equarent-admin.php:471
+#: admin/views/appearance.php:73
+#: admin/views/channels.php:70
+#: admin/views/footer.php:38
+#: admin/views/footer.php:66
+#: admin/views/listing.php:168
+#: admin/views/listing.php:320
+#: admin/views/seo.php:53
+msgid "Remove"
+msgstr ""
+
+#: admin/class-equarent-admin.php:455
+msgid "Save site structure"
+msgstr ""
+
+#: admin/class-equarent-admin.php:456
+#: admin/views/legal.php:20
+msgid "Saved."
+msgstr ""
+
+#: admin/class-equarent-admin.php:457
+msgid "Could not save."
+msgstr ""
+
+#: admin/class-equarent-admin.php:458
+msgid "Pages"
+msgstr ""
+
+#: admin/class-equarent-admin.php:459
+msgid "Add a page"
+msgstr ""
+
+#: admin/class-equarent-admin.php:460
+#: admin/views/legal.php:32
+msgid "New page"
+msgstr ""
+
+#: admin/class-equarent-admin.php:461
+msgid "Page"
+msgstr ""
+
+#: admin/class-equarent-admin.php:462
+msgid "Link"
+msgstr ""
+
+#: admin/class-equarent-admin.php:463
+msgid "Drag elements here"
+msgstr ""
+
+#: admin/class-equarent-admin.php:464
+msgid "Available elements"
+msgstr ""
+
+#: admin/class-equarent-admin.php:465
+msgid "Menu"
+msgstr ""
+
+#: admin/class-equarent-admin.php:466
+msgid "Add page link"
+msgstr ""
+
+#: admin/class-equarent-admin.php:467
+msgid "Add URL link"
+msgstr ""
+
+#: admin/class-equarent-admin.php:468
+#: admin/views/legal.php:84
+#: includes/class-equarent-sections.php:538
+msgid "Title"
+msgstr ""
+
+#: admin/class-equarent-admin.php:469
+#: admin/views/channels.php:91
+#: admin/views/footer.php:54
+#: admin/views/rates.php:211
+#: admin/views/rates.php:249
+#: admin/views/settings-languages.php:23
+msgid "Label"
+msgstr ""
+
+#: admin/class-equarent-admin.php:470
+msgid "URL"
+msgstr ""
+
+#: admin/class-equarent-admin.php:472
+msgid "Up"
+msgstr ""
+
+#: admin/class-equarent-admin.php:473
+msgid "Down"
+msgstr ""
+
+#: admin/class-equarent-admin.php:474
+msgid "Drag an element from the right into this page."
+msgstr ""
+
+#: admin/class-equarent-admin.php:475
+msgid "Height"
+msgstr ""
+
+#: admin/class-equarent-admin.php:476
+msgid "Style"
+msgstr ""
+
+#: admin/class-equarent-admin.php:477
+msgid "Thickness"
+msgstr ""
+
+#: admin/class-equarent-admin.php:478
+msgid "Width"
+msgstr ""
+
+#: admin/class-equarent-admin.php:479
+msgid "Colour"
+msgstr ""
+
+#: admin/class-equarent-admin.php:480
+msgid "Solid"
+msgstr ""
+
+#: admin/class-equarent-admin.php:481
+msgid "Dashed"
+msgstr ""
+
+#: admin/class-equarent-admin.php:482
+msgid "Dotted"
+msgstr ""
+
+#: admin/class-equarent-admin.php:483
+msgid "Double"
+msgstr ""
+
+#: admin/class-equarent-admin.php:511
+msgid "Describe your property"
+msgstr ""
+
+#: admin/class-equarent-admin.php:516
+#: admin/views/listing.php:173
+msgid "Add photos"
+msgstr ""
+
+#: admin/class-equarent-admin.php:521
+msgid "Set your nightly price"
+msgstr ""
+
+#: admin/class-equarent-admin.php:530
+msgid "Connect online payments (optional)"
+msgstr ""
+
+#: admin/class-equarent-admin.php:536
+msgid "Sync your platform calendars (optional)"
+msgstr ""
+
+#: admin/class-equarent-admin.php:541
+msgid "Publish your site (add [equarent_site] to a page)"
+msgstr ""
+
+#: admin/class-equarent-admin.php:752
+msgid "Translations"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1720
+#: admin/views/help-content.php:23
+msgid "Your property"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1723
+msgid "Alex Martin"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1745
+msgid "General"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1746
+msgid "Languages"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1747
+#: admin/views/settings-texts.php:36
+msgid "Custom texts"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1750
+#: admin/views/help-content.php:95
+msgid "Encryption key"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1753
+msgid "Payments"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1755
+#: admin/views/help-content.php:59
+msgid "Emails"
+msgstr ""
+
+#: admin/class-equarent-admin.php:1756
+#: includes/class-equarent-content.php:251
+#: includes/class-equarent-content.php:252
+#: includes/class-equarent-content.php:270
+msgid "EquaSuite"
+msgstr ""
+
+#: admin/views/appearance.php:15
+#: admin/views/listing.php:179
+msgid "Grid"
+msgstr ""
+
+#: admin/views/appearance.php:16
+#: admin/views/listing.php:180
+msgid "Masonry"
+msgstr ""
+
+#: admin/views/appearance.php:17
+#: admin/views/listing.php:181
+msgid "Mosaic (featured)"
+msgstr ""
+
+#: admin/views/appearance.php:18
+#: admin/views/listing.php:182
+msgid "Carousel"
+msgstr ""
+
+#: admin/views/appearance.php:19
+msgid "Fade slideshow"
+msgstr ""
+
+#: admin/views/appearance.php:22
+msgid "Website"
+msgstr ""
+
+#: admin/views/appearance.php:23
+msgid "Instagram"
+msgstr ""
+
+#: admin/views/appearance.php:24
+msgid "Facebook"
+msgstr ""
+
+#: admin/views/appearance.php:25
+msgid "Airbnb"
+msgstr ""
+
+#: admin/views/appearance.php:26
+msgid "Booking.com"
+msgstr ""
+
+#: admin/views/appearance.php:37
+msgid "Appearance saved."
+msgstr ""
+
+#: admin/views/appearance.php:45
+msgid "Theme"
+msgstr ""
+
+#: admin/views/appearance.php:49
+msgid "Accent colour"
+msgstr ""
+
+#: admin/views/appearance.php:51
+msgid "The main brand colour used across your site."
+msgstr ""
+
+#: admin/views/appearance.php:54
+msgid "Deep colour"
+msgstr ""
+
+#: admin/views/appearance.php:56
+msgid "The dark colour used for the hero and footer."
+msgstr ""
+
+#: admin/views/appearance.php:58
+msgid "Gallery style is set under My property → Photos; review display under Reviews → Settings."
+msgstr ""
+
+#: admin/views/appearance.php:72
+msgid "Select logo"
+msgstr ""
+
+#: admin/views/appearance.php:79
+msgid "Social links"
+msgstr ""
+
+#: admin/views/appearance.php:81
+msgid "Build your footer (columns, links, images) visually under"
+msgstr ""
+
+#: admin/views/appearance.php:82
+msgid "EquaRent → Footer"
+msgstr ""
+
+#: admin/views/appearance.php:95
+msgid "Save appearance"
+msgstr ""
+
+#: admin/views/calendar.php:20
+#: admin/views/rates.php:18
+msgid "Mon"
+msgstr ""
+
+#: admin/views/calendar.php:21
+#: admin/views/rates.php:19
+msgid "Tue"
+msgstr ""
+
+#: admin/views/calendar.php:22
+#: admin/views/rates.php:20
+msgid "Wed"
+msgstr ""
+
+#: admin/views/calendar.php:23
+#: admin/views/rates.php:21
+msgid "Thu"
+msgstr ""
+
+#: admin/views/calendar.php:24
+#: admin/views/rates.php:22
+msgid "Fri"
+msgstr ""
+
+#: admin/views/calendar.php:25
+#: admin/views/rates.php:23
+msgid "Sat"
+msgstr ""
+
+#: admin/views/calendar.php:26
+#: admin/views/rates.php:24
+msgid "Sun"
+msgstr ""
+
+#: admin/views/calendar.php:30
+#: admin/views/calendar.php:96
+#: includes/class-equarent-sections.php:331
+msgid "Available"
+msgstr ""
+
+#: admin/views/calendar.php:31
+#: admin/views/calendar.php:97
+msgid "Booked"
+msgstr ""
+
+#: admin/views/calendar.php:32
+#: admin/views/calendar.php:98
+msgid "Blocked"
+msgstr ""
+
+#: admin/views/calendar.php:36
+msgid "Dates blocked."
+msgstr ""
+
+#: admin/views/calendar.php:37
+msgid "Dates unblocked."
+msgstr ""
+
+#: admin/views/calendar.php:53
+msgid "Please choose a valid date range (end on or after start)."
+msgstr ""
+
+#: admin/views/calendar.php:103
+msgid "Block or unblock dates"
+msgstr ""
+
+#: admin/views/calendar.php:104
+msgid "Blocking marks the free days of the range unavailable. Unblocking only removes manual blocks — it never touches a booking."
+msgstr ""
+
+#: admin/views/calendar.php:110
+#: admin/views/rates.php:212
+#: admin/views/rates.php:253
+msgid "From"
+msgstr ""
+
+#: admin/views/calendar.php:114
+#: admin/views/rates.php:213
+#: admin/views/rates.php:257
+msgid "To"
+msgstr ""
+
+#: admin/views/calendar.php:118
+msgid "Note (optional)"
+msgstr ""
+
+#: admin/views/calendar.php:123
+msgid "Block"
+msgstr ""
+
+#: admin/views/calendar.php:124
+msgid "Unblock"
+msgstr ""
+
+#: admin/views/channels.php:18
+msgid "Channel added."
+msgstr ""
+
+#: admin/views/channels.php:19
+msgid "Channel removed."
+msgstr ""
+
+#: admin/views/channels.php:20
+msgid "Channels synced."
+msgstr ""
+
+#: admin/views/channels.php:21
+msgid "Sync frequency saved."
+msgstr ""
+
+#: admin/views/channels.php:24
+msgid "That does not look like a valid feed URL, or it is already connected. Paste the full http(s):// (or webcal://) address your platform gives you; local or private addresses are not accepted."
+msgstr ""
+
+#: admin/views/channels.php:39
+msgid "Import calendars"
+msgstr ""
+
+#: admin/views/channels.php:40
+msgid "Connect the iCal feed URLs your platforms (Airbnb, Booking.com, Vrbo…) give you. Each feed's booked dates are blocked automatically, imported on the schedule you set below."
+msgstr ""
+
+#: admin/views/channels.php:46
+msgid "Channel"
+msgstr ""
+
+#: admin/views/channels.php:47
+msgid "Feed URL"
+msgstr ""
+
+#: admin/views/channels.php:48
+msgid "Last sync"
+msgstr ""
+
+#: admin/views/channels.php:49
+#: admin/views/reservations.php:67
+#: admin/views/reviews.php:72
+msgid "Status"
+msgstr ""
+
+#: admin/views/channels.php:62
+msgid "OK"
+msgstr ""
+
+#: admin/views/channels.php:62
+msgid "Error"
+msgstr ""
+
+#: admin/views/channels.php:62
+msgid "Not synced"
+msgstr ""
+
+#: admin/views/channels.php:66
+msgid "Remove this channel? Its imported blocks will be cleared."
+msgstr ""
+
+#: admin/views/channels.php:81
+msgid "Sync now"
+msgstr ""
+
+#: admin/views/channels.php:88
+msgid "Add a channel"
+msgstr ""
+
+#: admin/views/channels.php:95
+msgid "iCal feed URL"
+msgstr ""
+
+#: admin/views/channels.php:100
+msgid "Add channel"
+msgstr ""
+
+#: admin/views/channels.php:106
+msgid "Sync frequency"
+msgstr ""
+
+#: admin/views/channels.php:107
+msgid "How often EquaRent imports the platform feeds. Note: effective freshness is also bound by how often each platform republishes its feed and by your site’s traffic (WordPress schedules run on page visits)."
+msgstr ""
+
+#: admin/views/channels.php:112
+msgid "Import every"
+msgstr ""
+
+#: admin/views/channels.php:119
+msgid "Save frequency"
+msgstr ""
+
+#: admin/views/channels.php:124
+msgid "Export calendar"
+msgstr ""
+
+#: admin/views/channels.php:125
+msgid "Give this URL to each platform so they block the dates booked directly on your site."
+msgstr ""
+
+#: admin/views/dashboard.php:20
+msgid "Upcoming arrivals"
+msgstr ""
+
+#. translators: %d: number of pending reservations.
+#: admin/views/dashboard.php:25
+#, php-format
+msgid "%d reservation awaiting payment."
+msgid_plural "%d reservations awaiting payment."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/dashboard.php:27
+#: admin/views/reviews.php:88
+msgid "View"
+msgstr ""
+
+#: admin/views/dashboard.php:32
+msgid "No upcoming confirmed bookings yet."
+msgstr ""
+
+#: admin/views/dashboard.php:37
+#: admin/views/rates.php:283
+#: includes/class-equarent-sections.php:336
+msgid "Check-in"
+msgstr ""
+
+#: admin/views/dashboard.php:38
+#: admin/views/rates.php:287
+#: includes/class-equarent-sections.php:337
+msgid "Check-out"
+msgstr ""
+
+#: admin/views/dashboard.php:39
+#: admin/views/reservations.php:66
+msgid "Guest"
+msgstr ""
+
+#: admin/views/dashboard.php:40
+#: admin/views/reservations.php:63
+msgid "Reference"
+msgstr ""
+
+#: admin/views/footer.php:37
+#: admin/views/footer.php:89
+msgid "Drag to reorder"
+msgstr ""
+
+#: admin/views/footer.php:42
+msgid "Text link"
+msgstr ""
+
+#: admin/views/footer.php:43
+msgid "Image link"
+msgstr ""
+
+#: admin/views/footer.php:44
+msgid "Legal page"
+msgstr ""
+
+#: admin/views/footer.php:45
+#: includes/class-equarent-sections.php:59
+msgid "Language switcher"
+msgstr ""
+
+#: admin/views/footer.php:46
+msgid "Custom HTML"
+msgstr ""
+
+#: admin/views/footer.php:49
+msgid "Same tab"
+msgstr ""
+
+#: admin/views/footer.php:50
+msgid "New tab"
+msgstr ""
+
+#: admin/views/footer.php:57
+msgid "— choose a page —"
+msgstr ""
+
+#: admin/views/footer.php:65
+#: admin/views/seo.php:52
+msgid "Choose image"
+msgstr ""
+
+#: admin/views/footer.php:67
+msgid "Rounded corners"
+msgstr ""
+
+#: admin/views/footer.php:69
+msgid "Simple formatted HTML, e.g. “Site by <a href=…><img src=…></a>”"
+msgstr ""
+
+#: admin/views/footer.php:90
+msgid "Column title (optional)"
+msgstr ""
+
+#: admin/views/footer.php:91
+msgid "Remove column"
+msgstr ""
+
+#: admin/views/footer.php:98
+msgid "+ Add item"
+msgstr ""
+
+#: admin/views/footer.php:110
+msgid "Footer saved."
+msgstr ""
+
+#: admin/views/footer.php:118
+msgid "Build your site footer as columns. In each column add items: a text link, an image link, a link to one of your legal pages, or the language switcher. Links open in the same tab or a new one."
+msgstr ""
+
+#: admin/views/footer.php:124
+msgid "+ Add column"
+msgstr ""
+
+#: admin/views/footer.php:128
+msgid "Save footer"
+msgstr ""
+
+#: admin/views/help-content.php:17
+msgid "Getting started"
+msgstr ""
+
+#: admin/views/help-content.php:18
+msgid "<p>EquaRent turns your WordPress site into a complete booking website for your rental: a public page where guests discover the property, check availability and pay, and an admin where you manage everything. EquaRent runs the booking website for your rental property, end to end.</p><p>Everything lives under the <strong>EquaRent</strong> menu in your WordPress admin. A good first run-through:</p><ol><li><strong>My property</strong> &mdash; describe the place, set its capacity, add photos and amenities.</li><li><strong>Pricing</strong> &mdash; set your nightly rate, weekend rate and seasons, then choose how guests pay.</li><li><strong>Settings &rarr; Encryption key</strong> &mdash; generate your key so payment secrets are encrypted at rest, then back it up.</li><li><strong>Settings &rarr; Payments</strong> &mdash; connect Stripe (optional) so guests can pay online.</li><li><strong>Site layout</strong> and <strong>Appearance</strong> &mdash; arrange the public site and pick its look.</li><li>Publish the site on a WordPress page with the shortcode <code>[equarent_site]</code>.</li></ol><p>The <strong>Dashboard</strong> (the EquaRent menu's first screen) gives you an at-a-glance view and quick links to each of these steps. You do not need to finish everything at once &mdash; sensible defaults are in place from the start, and you can refine as you go.</p><p>When you no longer need EquaRent, <strong>Settings &rarr; General</strong> lets you choose whether to keep or erase all of its data on uninstall.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:24
+msgid "<p>Open <strong>EquaRent &rarr; My property</strong>. This single page is your property's identity card &mdash; everything a guest sees about the place itself.</p><p><strong>Identity.</strong> Give the property its name, a short tagline and a full description. These feed both the public page and, where you leave SEO fields blank, your search-engine snippet.</p><p><strong>Capacity.</strong> Set the maximum number of guests, bedrooms, beds and bathrooms. The guest count is enforced at booking time, so a stay can never be booked for more people than the place holds.</p><p><strong>Photos.</strong> Add photos from the WordPress media library and drag them into the order you want. The first photo is the lead image used on the public page and as the default social-share image. You choose how the gallery is displayed &mdash; Grid, Mosaic (featured), Masonry, Carousel or Fade slideshow &mdash; right here on the <strong>Photos</strong> tab.</p><p><strong>Amenities.</strong> Tick the amenities your property offers (Wi-Fi, parking, pool, and so on), grouped for clarity. If something you offer is not in the list, <strong>add your own custom amenity</strong> right there and it becomes a normal, tickable item shown to guests.</p><p><strong>Per-language content.</strong> Text fields such as the name and descriptions can be written in each of your enabled front languages. Fill in a field for a language to show guests that version; leave it blank and EquaRent falls back to your default language, then to the base text. This is the content layer &mdash; see the <strong>Front languages</strong> section for how languages are enabled and translated for interface wording.</p><p><strong>Location &amp; map.</strong> Set the property's town or commune and pin it on the map. The public page shows a <strong>privacy-friendly map that loads only when a visitor clicks it</strong> &mdash; no third-party script runs until then. You can also record a <strong>registration number</strong> where local rules require one, and a <strong>star classification</strong>.</p><p><strong>Beds.</strong> Describe the sleeping arrangement &mdash; the number and type of beds (for example double, single, sofa beds, bunks and cots) &mdash; so guests know exactly how the place sleeps.</p><p><strong>Stay rules.</strong> Set your check-in and check-out times and your house rules (for example pets or smoking, each as allowed, on request, or not allowed).</p><p><strong>Contact.</strong> Record the contact details tied to this property.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:30
+msgid "<p>Open <strong>EquaRent &rarr; Pricing</strong>. Rates are built up in layers, from the most general to the most specific, and the final nightly price is computed per stay.</p><p><strong>Base and weekend nightly rates.</strong> Set your standard nightly price, and optionally a different rate for weekend nights. The weekend rate applies automatically to the nights you designate as weekend nights.</p><p><strong>Seasons.</strong> Add date ranges with their own nightly rate &mdash; high season, low season, holiday periods, and so on. A season's rate overrides the base/weekend rate for nights that fall inside it. Seasons are the right tool for predictable, calendar-driven price changes.</p><p><strong>Length-of-stay (LOS) pricing.</strong> Reward longer bookings with rules based on how many nights the guest stays &mdash; for example a discount from 7 nights, a bigger one from 28. LOS adjustments are applied on top of the nightly rates, so a weekly or monthly stay is priced attractively without you quoting each case by hand.</p><p>The quote a guest sees always reflects their exact dates: EquaRent walks each night of the requested stay, applies the right rate for that night, then applies any length-of-stay rule. How that total is <em>collected</em> is set in the <strong>Payment</strong> section of the same Pricing page &mdash; see below.</p><p><strong>Fees and taxes.</strong> On top of the nightly accommodation you can add a <strong>cleaning fee</strong>, an <strong>extra-guest fee</strong> (charged per extra guest per night, above the number of guests included in the price), and a <strong>tourist tax</strong> &mdash; either a fixed amount per person per night or a percentage of the accommodation.</p><p><strong>Stay length, guests and currency.</strong> Set the <strong>minimum</strong> and <strong>maximum</strong> number of nights, the number of <strong>guests included</strong> in the base price, and the <strong>currency</strong> quotes are shown in.</p><p><strong>Free cancellation (optional).</strong> Offer free cancellation up to a chosen number of days before check-in; for stays paid in full online, the deadline date is shown to the guest next to the quoted price.</p><p><strong>Quote simulator.</strong> A built-in simulator on the Pricing page lets you enter trial dates and a guest count and see the exact price breakdown a guest would get, so you can check your rules before going live.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:35
+#: admin/views/rates.php:153
+msgid "Payment"
+msgstr ""
+
+#: admin/views/help-content.php:36
+msgid "<p>On the <strong>Pricing</strong> page, the <strong>Payment</strong> section decides how guests settle their stay. Payment is all-or-nothing &mdash; two clear options:</p><ul><li><strong>Pay in full</strong> &mdash; the guest pays the whole amount at checkout and the booking is confirmed on payment. This needs Stripe connected: until a valid Stripe key is in place the option stays greyed out and the server refuses a full-payment booking, so you never advertise online payment you cannot actually take.</li><li><strong>No online payment (booking requests)</strong> &mdash; no money is taken on the site. The guest's booking arrives as a <em>request</em> that you confirm (or decline) yourself from <strong>Reservations</strong>. Use this if you collect payment by other means.</li></ul><p>A stay is paid in full online or not at all. <strong>Refunds are handled manually from your Stripe dashboard</strong> (cancelling a reservation in EquaRent frees its dates but does not itself move money).</p><p><strong>Connecting Stripe.</strong> To take the full payment online you connect Stripe under <strong>Settings &rarr; Payments</strong>. Enter your Stripe secret key; guests are then sent to Stripe's secure hosted checkout to pay &mdash; card details never touch your site.</p><p><strong>The signed webhook.</strong> Stripe confirms a successful payment by calling back to your site. EquaRent gives you a <strong>webhook URL</strong> on the Payments tab; add a webhook in your Stripe dashboard for the <code>checkout.session.completed</code> event pointing at that URL, then paste the webhook's <strong>signing secret</strong> back into EquaRent. For security, EquaRent refuses any webhook it cannot verify against that secret &mdash; so until the signing secret is set, payments will not auto-confirm. Once it is in place, paid bookings confirm themselves automatically.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:41
+msgid "Bookings & anti-double-booking"
+msgstr ""
+
+#: admin/views/help-content.php:42
+msgid "<p>All bookings land under <strong>EquaRent &rarr; Reservations</strong>, where you can see each stay's dates, guest, amount and status, and confirm or cancel requests. The <strong>Calendar</strong> screen shows the same information laid out month by month.</p><p><strong>How a booking flows.</strong> A guest picks dates on your public site and checks out. With online payment on, a confirmed payment (verified by the Stripe signed webhook) confirms the stay automatically. With no online payment, the stay arrives as a request for you to confirm.</p><p><strong>Why the same night can never be sold twice on your site.</strong> EquaRent claims availability <strong>atomically, one night at a time</strong>. When a stay is being confirmed, the database reserves each individual night of that stay in a single all-or-nothing operation: if even one of those nights is already taken, the whole claim fails and nothing is half-booked. Because the claim happens at the database level, two guests checking out at the same moment for overlapping dates cannot both succeed &mdash; the first to commit wins the contested nights, the second is cleanly refused. This is what makes your own site immune to double-booking.</p><p>The one thing your site cannot control on its own is bookings taken on <em>other</em> platforms &mdash; that is what calendar sync is for, and its limits are explained next.</p><p><strong>Manual block / unblock.</strong> On the <strong>Calendar</strong> screen you can block a date range yourself (your own stay, maintenance, and so on): blocking marks the free days unavailable, and unblocking removes only your manual blocks &mdash; it never touches a real booking.</p><p><strong>Who confirms a booking.</strong> Under <strong>Settings &rarr; General</strong>, the <strong>Require owner validation</strong> toggle decides whether no-payment bookings stay pending for you to validate or are confirmed automatically. Online payments always wait for the payment regardless of this setting.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:47
+msgid "Calendar sync (iCal)"
+msgstr ""
+
+#: admin/views/help-content.php:48
+msgid "<p>Open <strong>EquaRent &rarr; Channels</strong>. If you also list the property on Airbnb, Booking.com, Vrbo and the like, iCal sync keeps their booked dates and yours from colliding.</p><p>It works in two directions, both of which you set up here:</p><ul><li><strong>Import the platform feed.</strong> Under <em>Import calendar</em>, add the iCal feed URL the platform gives you. EquaRent reads that feed and blocks the dates already booked elsewhere, so guests on your site cannot book a night Airbnb has already sold.</li><li><strong>Export your feed to the platforms.</strong> Under <em>Export calendar</em>, EquaRent gives you your own <code>.ics</code> export URL. Paste that URL into each platform so <em>they</em> block the dates booked directly on your site.</li></ul><p><strong>Sync timing.</strong> Feeds are pulled on a schedule (hourly by default), and you can also press <strong>Sync now</strong> at any time to pull them immediately.</p><p><strong>Understand the inherent iCal limit &mdash; this matters.</strong> iCal is a one-way, scheduled, availability-only mechanism. It carries <em>which dates are blocked</em>, nothing else (no prices, no guest details). Each side <strong>pulls</strong> the other's feed on its own timetable, and at the moment a guest books, EquaRent reads the <em>last copy it fetched</em>, held locally &mdash; not a live query of the other platform. Because of that pull-on-a-schedule design, there is a small, unavoidable window between a booking happening on one platform and every other platform having fetched the update. During that window the same night can, in principle, be booked on two platforms at once. This is a property of iCal itself, not of EquaRent: shortening the sync interval and giving every platform your export URL narrows the window but cannot eliminate it.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:53
+#: admin/views/settings-languages.php:16
+msgid "Front languages"
+msgstr ""
+
+#: admin/views/help-content.php:54
+msgid "<p>Your public site can speak these native languages: <strong>French, English, German, Spanish and Portuguese</strong>. Languages are handled in three distinct layers so you only ever edit what you mean to.</p><p><strong>1. Which languages are on &mdash; Settings &rarr; Languages.</strong> Enable or disable each of these native languages, and pick the one <strong>default</strong> language. The default doubles as the <strong>fallback</strong>: whenever a translation is missing, EquaRent shows the default language's version rather than an empty space. The native languages are always available to enable; they can be switched off but not deleted.</p><p><strong>2. Interface wording &mdash; Settings &rarr; Custom texts.</strong> The buttons and labels on your public site ship already translated into all of them. If you want different wording &mdash; say, \"Reserve\" instead of \"Book\" &mdash; override any interface string here, one language at a time. Your overrides sit on top of the shipped translations, so you only touch the few phrases you care about.</p><p><strong>3. Your content.</strong> The property name, descriptions and similar owner-written text are entered per language on the <strong>My property</strong> page (see <em>Your property</em>). Fill in a language to show it; leave it blank to fall back to the default language.</p><p><strong>Letting guests switch.</strong> A language switcher appears in the site header automatically. You can also drop one anywhere with the shortcode <code>[equarent_language_switcher]</code>, and add it as an element in the <strong>Site layout</strong> builder.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:60
+msgid "<p>Open <strong>EquaRent &rarr; Settings &rarr; Emails</strong>. EquaRent sends transactional messages around each booking &mdash; request received, booking confirmed, cancellation, review request &mdash; to both the guest and you.</p><p><strong>Per-language rich templates.</strong> Every message has an editable subject and HTML body, and you can write each one in your enabled front languages so guests are emailed in their own language. Sensible defaults ship in code, so the emails work before you touch anything.</p><p><strong>Placeholders.</strong> Drop these into a subject or body and EquaRent fills them in per booking: <code>{{guest_name}}</code>, <code>{{property}}</code>, <code>{{checkin}}</code>, <code>{{checkout}}</code>, <code>{{guests}}</code>, <code>{{reference}}</code>, <code>{{total}}</code> and <code>{{review_link}}</code> (used by the review-request email).</p><p><strong>Sender identity.</strong> Set the <strong>sender name</strong> and <strong>sender email</strong> your messages come from, so guests recognise who is writing.</p><p><strong>Delivery.</strong> EquaRent hands its messages to WordPress to send. For reliable rich-HTML delivery that lands in the inbox, install a mail plugin that routes WordPress email through a real mail service &mdash; the free <strong>Brevo</strong> plugin, or any SMTP plugin. EquaRent sends; your mail plugin delivers.</p><p><strong>Preview.</strong> Use the preview on each template to see how a message renders, with placeholders filled by sample data, before relying on it.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:66
+msgid "<p>Open <strong>EquaRent &rarr; Reviews</strong>. EquaRent collects reviews directly on your own site and puts you in control of what appears.</p><p><strong>On-site reviews.</strong> Guests can leave a star rating and comment on your public page, with their consent recorded. The <strong>Settings</strong> tab (top-right of the Reviews screen) is where you choose how reviews are displayed &mdash; cards, a list or a carousel.</p><p><strong>Moderation &mdash; your choice.</strong> On the same <strong>Settings</strong> tab, decide whether reviews are <strong>moderated before publishing</strong> (the default: each one waits for your approval) or <strong>published immediately</strong>. When moderation is on, use the filter tabs (All, Pending, Approved, Rejected) to work through them.</p><p><strong>Managing each review.</strong> Every row has quick icon actions &mdash; approve (green check), reject (red cross) and delete (trash) &mdash; plus an <strong>eye</strong> button that expands the full review so you can read it in context before deciding.</p><p><strong>Automatic review-request email.</strong> After a stay ends, EquaRent can email the guest asking for a review, with a one-click link (the <code>{{review_link}}</code> placeholder) straight to the review form. Turn this on and set the <strong>delay</strong> &mdash; how many days after checkout the request is sent &mdash; under <strong>Settings &rarr; General</strong>. A short, well-timed nudge is the single most effective way to build up genuine reviews.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:71
+msgid "Legal & custom-HTML pages"
+msgstr ""
+
+#: admin/views/help-content.php:72
+msgid "<p>Open <strong>EquaRent &rarr; Legal pages</strong>. Here you create standalone content pages &mdash; terms, cancellation policy, privacy notice, house rules, or any custom page &mdash; each written as rich HTML and identified by a short <strong>slug</strong> (for example <code>terms</code>).</p><p>Display a page in two ways:</p><ul><li><strong>Footer links.</strong> Pages you mark for the footer appear automatically as links in your public site's footer &mdash; the usual home for legal notices.</li><li><strong>Anywhere, via shortcode.</strong> Render a specific page wherever you like with <code>[equarent_legal slug=\"terms\"]</code> (using that page's slug).</li></ul><p>Because the body is full HTML, these pages double as a simple way to publish any extra informational content alongside your rental, with the same look as the rest of your EquaRent site.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:78
+msgid "<p>Open <strong>EquaRent &rarr; SEO</strong>. These settings control how your rental page looks in search results and when its link is shared.</p><p><strong>Search &amp; social metadata.</strong> Set a <strong>page title</strong> and <strong>meta description</strong> for search engines, and an <strong>Open Graph / social share image</strong> for the preview card shown when your link is posted on social networks or messaging apps. Leave any field blank and EquaRent falls back sensibly &mdash; to your property name, a trimmed description, and your first photo &mdash; so you are never left with an empty snippet.</p><p>There is also a <strong>noindex</strong> option that asks search engines not to list the page; leave it off for a public rental site you want found.</p><p><strong>Google Search Console verification.</strong> To prove to Google that you own the site, paste the token from Google's \"HTML tag\" verification method into the <strong>Search Console verification token</strong> field (just the content value, not the whole tag). EquaRent prints the verification meta tag for you. This only confirms ownership &mdash; it sends nothing to Google by itself.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:83
+msgid "Appearance & site layout"
+msgstr ""
+
+#: admin/views/help-content.php:84
+msgid "<p>Two menus shape your public site: <strong>Site layout</strong> (its structure) and <strong>Appearance</strong> (its look).</p><p><strong>Site layout.</strong> Build your site as one or more pages. Drag elements &mdash; your property description, photo gallery, booking form, reviews, the language switcher, and so on &mdash; into each page, and arrange the navigation menu with links to your pages, internal pages, or any URL. Two <strong>layout primitives</strong> let you fine-tune spacing: a <strong>Spacer</strong> (an adjustable gap, set in pixels) and a <strong>Separator</strong> (a horizontal rule whose style, thickness, width and colour you choose) &mdash; drop them between sections to give the page room to breathe.</p><p><strong>Appearance.</strong> Set your own <strong>accent colour</strong> and <strong>deep colour</strong> to tune buttons, links and headings across the site, and upload your <strong>logo</strong>.</p><p><strong>Display styles live with their content.</strong> The <strong>gallery style</strong> (Grid, Mosaic (featured), Masonry, Carousel or Fade slideshow) is set on <strong>My property &rarr; Photos</strong> &mdash; next to the content it governs.</p><p><strong>Footer &amp; social links.</strong> Build your site footer under <strong>EquaRent &rarr; Footer</strong> as columns of items &mdash; text links, image links, links to your legal pages, or the language switcher. Add your <strong>Website, Instagram, Facebook, Airbnb and Booking.com</strong> links under <strong>Appearance &rarr; Social links</strong>.</p><p><strong>Publishing the site.</strong> Place the shortcode <code>[equarent_site]</code> on a WordPress page to render the whole site, or render a single layout page with <code>[equarent_page slug=\"...\"]</code>.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:89
+msgid "EquaSuite content"
+msgstr ""
+
+#: admin/views/help-content.php:90
+msgid "<p>Under <strong>EquaRent &rarr; Settings &rarr; EquaSuite</strong>, you can optionally let EquaRent show EquaSuite news and offers inside its admin &mdash; a small banner plus an \"EquaSuite\" page &mdash; loaded over HTTPS from <code>marketing.equadev.fr</code>.</p><p>This is <strong>off by default</strong>: with it disabled, nothing is ever fetched. Turning it on is a deliberate technical opt-in, separate from any marketing consent, and you can revoke it at any time. When enabled, the only information sent is technical and used solely to return the right content to display: the plugin identifier, a content-set key (which set of news/offers to return), your admin display language, and &mdash; as with any web request &mdash; your site URL and IP. The service is passive: it only returns content to show you and does not store that information or use it to contact you.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:96
+msgid "<p>EquaRent encrypts sensitive payment secrets (such as your Stripe keys and webhook signing secret) at rest using an encryption key known as the <strong>KEK</strong>. Manage it under <strong>EquaRent &rarr; Settings &rarr; Encryption key</strong>.</p><p><strong>Setting it up.</strong> Generate the key from that tab. EquaRent shows you the exact <code>EQUARENT_KEK</code> line to add to your <code>wp-config.php</code>, and where to add it (just before the \"That's all, stop editing!\" comment) &mdash; pasting it in yourself is the recommended path. If <code>wp-config.php</code> is writable, an optional button can add that single line for you after you tick a confirmation box; nothing is written to <code>wp-config.php</code> without your explicit go-ahead. The key lives in your site's configuration, not in the database &mdash; so a database leak alone does not expose your payment secrets.</p><p><strong>Back it up &mdash; and keep the backup safe.</strong> Download the key backup and store it off-site. This matters: <strong>if the key were ever lost, the secrets encrypted with it could no longer be read</strong>, and you would have to re-enter them. EquaRent reminds you until you have backed it up.</p><p><strong>Restoring or replacing.</strong> You can import a key backup &mdash; for example when moving to a new server. Be careful: replacing the active key with a <em>different</em> one makes anything encrypted with the old key unreadable, so EquaRent asks you to download the current key first and to type a confirmation word before it will replace it.</p>"
+msgstr ""
+
+#: admin/views/help-content.php:101
+msgid "Shortcodes reference"
+msgstr ""
+
+#: admin/views/help-content.php:102
+msgid "<p>EquaRent exposes seven shortcodes you can place on any WordPress page or post. The first is all most sites need; the rest let you scatter individual pieces across your own pages.</p><p><strong>The whole site</strong></p><ul><li><code>[equarent_site]</code> &mdash; renders your complete rental site (all layout pages, navigation, booking). This is the main one; put it on the page you want to be your rental website.</li><li><code>[equarent_page slug=\"...\"]</code> &mdash; renders a single layout page by its slug, for when you want to place one part of the site on its own WordPress page.</li></ul><p><strong>Reviews</strong></p><ul><li><code>[equarent_reviews]</code> &mdash; a highlight band of your best approved reviews (title and rating), auto-scrolling, in the display style set under <strong>Reviews &rarr; Settings</strong>.</li><li><code>[equarent_reviews_list]</code> &mdash; the full, paginated list of approved reviews, for a dedicated \"Reviews\" page.</li><li><code>[equarent_review_form]</code> &mdash; the review collection form (star rating, comment, consent). A review is accepted only from the personal link emailed to a guest after their stay; that link opens your main EquaRent page (the one with [equarent_site]) with the form ready. Placed on another page, this block shows the form only when that page is opened with the same personal link, and a short note otherwise.</li></ul><p><strong>Pieces</strong></p><ul><li><code>[equarent_legal slug=\"...\"]</code> &mdash; renders one of your legal / custom-HTML pages by its slug (for example <code>[equarent_legal slug=\"terms\"]</code>).</li><li><code>[equarent_language_switcher]</code> &mdash; drops the front-language switcher anywhere. (One already appears in the site header automatically.)</li></ul>"
+msgstr ""
+
+#: admin/views/help-content.php:105
+msgid ""
+"<p class=\"equarent-help-sub\"><strong>What EquaRent Free does</strong></p>\n"
+"<ul class=\"equarent-featlist\">\n"
+"<li>A complete website for your rental property — photos, amenities, a click-to-load location map and a direct booking tunnel.</li>\n"
+"<li>Online payment with Stripe: pay in full, or no online payment (a booking request you confirm).</li>\n"
+"<li>Nightly pricing with weekend rates, seasons and length-of-stay pricing, plus cleaning fee and tourist tax.</li>\n"
+"<li>A multilingual front office in the built-in languages (English, French, German, Spanish, Portuguese): per-language content, fully overridable interface texts, and a language switcher.</li>\n"
+"<li>iCal calendar sync — import your platforms&rsquo; feeds and give them your export feed — with a configurable sync frequency, to avoid double-bookings.</li>\n"
+"<li>On-site guest reviews with moderation and an automatic post-stay review-request email.</li>\n"
+"<li>Your own accent and deep colours, logo and gallery display modes, plus a page &amp; menu site builder.</li>\n"
+"<li>Rich, per-language email templates; legal / custom-HTML pages; SEO meta and Google Search Console verification; payment secrets encrypted at rest.</li>\n"
+"</ul>\n"
+"<p class=\"equarent-help-sub\"><strong>What EquaRent Pro adds</strong></p>\n"
+"<ul class=\"equarent-featlist\">\n"
+"<li>Everything in Free: the complete site, Stripe payments, the built-in front languages, iCal sync, reviews, pricing, the site builder, emails, SEO and legal pages.</li>\n"
+"<li><strong>Several properties, each with its own calendar, content and settings.</strong></li>\n"
+"<li><strong>Additional custom front languages.</strong></li>\n"
+"<li><strong>Flexible deposits (a percentage, or a fixed amount per night) and advanced discount rules.</strong></li>\n"
+"<li><strong>Import of reviews from other platforms (Google, Booking.com…).</strong></li>\n"
+"<li><strong>Google Analytics &amp; Ads (gtag) for traffic and ad-campaign conversion tracking.</strong></li>\n"
+"<li><strong>Advanced page-builder blocks for the site layout: HTML, shortcode, and link/anchor button blocks.</strong></li>\n"
+"<li><strong>Per-property iCal calendars, plus two-way channel sync through a channel manager such as Smoobu — syncing bookings and rates as well as the availability that iCal exchanges.</strong></li>\n"
+"<li><strong>Premium section blocks.</strong></li>\n"
+"</ul>\n"
+"<p>EquaRent Pro adds the features listed above. See the “Upgrade to Pro” page to get it.</p>\n"
+""
+msgstr ""
+
+#: admin/views/help.php:37
+msgid "Free vs Pro — What each plan does"
+msgstr ""
+
+#: admin/views/layout.php:17
+msgid "Build your site as pages: drag elements from the right into each page, arrange the menu, and save. Place [equarent_site] on a page for the whole site, or [equarent_page slug=\"…\"] to embed a single page anywhere."
+msgstr ""
+
+#: admin/views/layout.php:18
+msgid "Loading…"
+msgstr ""
+
+#: admin/views/legal.php:24
+msgid "Create pages such as your terms of sale, privacy policy or cookie policy. Each page holds free HTML — use the visual editor to format text, or the “Text” tab to paste raw HTML. Link them from the footer builder, or embed one anywhere with its shortcode."
+msgstr ""
+
+#: admin/views/legal.php:29
+msgid "New page title"
+msgstr ""
+
+#: admin/views/legal.php:30
+msgid "e.g. Privacy policy"
+msgstr ""
+
+#: admin/views/legal.php:37
+msgid "No legal pages yet."
+msgstr ""
+
+#: admin/views/legal.php:50
+msgid "Shortcode:"
+msgstr ""
+
+#: admin/views/legal.php:88
+msgid "Content (HTML)"
+msgstr ""
+
+#: admin/views/legal.php:113
+msgid "Save page"
+msgstr ""
+
+#: admin/views/legal.php:117
+msgid "Delete this page?"
+msgstr ""
+
+#: admin/views/legal.php:121
+msgid "Delete page"
+msgstr ""
+
+#: admin/views/listing.php:14
+msgid "Not allowed"
+msgstr ""
+
+#: admin/views/listing.php:15
+msgid "On request"
+msgstr ""
+
+#: admin/views/listing.php:16
+msgid "Allowed"
+msgstr ""
+
+#: admin/views/listing.php:20
+#: includes/class-equarent-amenities.php:125
+msgid "Double bed"
+msgstr ""
+
+#: admin/views/listing.php:21
+msgid "Queen bed"
+msgstr ""
+
+#: admin/views/listing.php:22
+msgid "King bed"
+msgstr ""
+
+#: admin/views/listing.php:23
+#: includes/class-equarent-amenities.php:126
+msgid "Single bed"
+msgstr ""
+
+#: admin/views/listing.php:24
+msgid "Sofa bed"
+msgstr ""
+
+#: admin/views/listing.php:25
+msgid "Bunk bed"
+msgstr ""
+
+#: admin/views/listing.php:26
+msgid "Baby cot"
+msgstr ""
+
+#: admin/views/listing.php:30
+msgid "French"
+msgstr ""
+
+#: admin/views/listing.php:31
+msgid "English"
+msgstr ""
+
+#: admin/views/listing.php:32
+msgid "German"
+msgstr ""
+
+#: admin/views/listing.php:33
+msgid "Spanish"
+msgstr ""
+
+#: admin/views/listing.php:34
+msgid "Italian"
+msgstr ""
+
+#: admin/views/listing.php:35
+msgid "Dutch"
+msgstr ""
+
+#: admin/views/listing.php:36
+msgid "Portuguese"
+msgstr ""
+
+#: admin/views/listing.php:49
+msgid "Property saved."
+msgstr ""
+
+#: admin/views/listing.php:56
+msgid "Property sections"
+msgstr ""
+
+#: admin/views/listing.php:57
+#: admin/views/listing.php:68
+msgid "Identity"
+msgstr ""
+
+#: admin/views/listing.php:58
+msgid "Capacity"
+msgstr ""
+
+#: admin/views/listing.php:60
+#: admin/views/listing.php:198
+#: includes/class-equarent-amenities.php:258
+#: includes/class-equarent-sections.php:54
+msgid "Location"
+msgstr ""
+
+#: admin/views/listing.php:61
+#: admin/views/listing.php:227
+msgid "Beds"
+msgstr ""
+
+#: admin/views/listing.php:62
+#: admin/views/listing.php:240
+msgid "Stay rules"
+msgstr ""
+
+#: admin/views/listing.php:63
+msgid "Contact"
+msgstr ""
+
+#: admin/views/listing.php:64
+#: admin/views/listing.php:293
+#: includes/class-equarent-sections.php:51
+#: includes/class-equarent-sections.php:286
+msgid "Amenities"
+msgstr ""
+
+#: admin/views/listing.php:70
+msgid "Pick a language to enter its content. The default language is marked with an asterisk; a green dot means that language is complete, an orange dot that something is missing."
+msgstr ""
+
+#: admin/views/listing.php:73
+msgid "Property name"
+msgstr ""
+
+#: admin/views/listing.php:74
+msgid "Tagline"
+msgstr ""
+
+#: admin/views/listing.php:74
+msgid "A short line shown under the name."
+msgstr ""
+
+#: admin/views/listing.php:75
+msgid "Short description"
+msgstr ""
+
+#: admin/views/listing.php:76
+msgid "Full description"
+msgstr ""
+
+#: admin/views/listing.php:83
+msgid "Town / commune"
+msgstr ""
+
+#: admin/views/listing.php:87
+msgid "Registration number"
+msgstr ""
+
+#: admin/views/listing.php:89
+msgid "Where your local rules require one to be displayed."
+msgstr ""
+
+#: admin/views/listing.php:92
+msgid "Star classification"
+msgstr ""
+
+#: admin/views/listing.php:94
+#: admin/views/rates.php:28
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of stars.
+#: admin/views/listing.php:99
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/listing.php:109
+msgid "Capacity &amp; layout"
+msgstr ""
+
+#: admin/views/listing.php:113
+msgid "Maximum guests"
+msgstr ""
+
+#: admin/views/listing.php:117
+msgid "Adults"
+msgstr ""
+
+#: admin/views/listing.php:121
+msgid "Children"
+msgstr ""
+
+#: admin/views/listing.php:125
+msgid "Infants"
+msgstr ""
+
+#: admin/views/listing.php:129
+msgid "Bedrooms"
+msgstr ""
+
+#: admin/views/listing.php:133
+msgid "Bathrooms"
+msgstr ""
+
+#: admin/views/listing.php:137
+msgid "Separate toilets"
+msgstr ""
+
+#: admin/views/listing.php:141
+msgid "Surface (m²)"
+msgstr ""
+
+#: admin/views/listing.php:145
+msgid "Levels"
+msgstr ""
+
+#: admin/views/listing.php:149
+#: includes/class-equarent-amenities.php:260
+msgid "Pets"
+msgstr ""
+
+#: admin/views/listing.php:161
+msgid "Add your best photos. The first one is used as the hero background."
+msgstr ""
+
+#: admin/views/listing.php:183
+msgid "Slideshow (fade)"
+msgstr ""
+
+#: admin/views/listing.php:187
+msgid "Gallery style"
+msgstr ""
+
+#: admin/views/listing.php:193
+msgid "How your photos are presented on the front (all modes support full-screen view on click)."
+msgstr ""
+
+#: admin/views/listing.php:201
+msgid "Full address"
+msgstr ""
+
+#: admin/views/listing.php:207
+msgid "Show the full address publicly"
+msgstr ""
+
+#: admin/views/listing.php:208
+msgid "When off, only the town is shown."
+msgstr ""
+
+#: admin/views/listing.php:215
+msgid "Latitude"
+msgstr ""
+
+#: admin/views/listing.php:219
+msgid "Longitude"
+msgstr ""
+
+#: admin/views/listing.php:223
+msgid "Coordinates are used to place the map. You can fill them later."
+msgstr ""
+
+#: admin/views/listing.php:228
+msgid "How many of each bed type across the property."
+msgstr ""
+
+#: admin/views/listing.php:243
+msgid "Check-in from"
+msgstr ""
+
+#: admin/views/listing.php:247
+msgid "Check-in until"
+msgstr ""
+
+#: admin/views/listing.php:251
+msgid "Check-out until"
+msgstr ""
+
+#: admin/views/listing.php:257
+msgid "House rules"
+msgstr ""
+
+#: admin/views/listing.php:257
+msgid "One rule per line."
+msgstr ""
+
+#: admin/views/listing.php:264
+msgid "Contact &amp; languages"
+msgstr ""
+
+#: admin/views/listing.php:267
+msgid "Contact name"
+msgstr ""
+
+#: admin/views/listing.php:271
+msgid "Contact email"
+msgstr ""
+
+#: admin/views/listing.php:275
+msgid "Contact phone"
+msgstr ""
+
+#: admin/views/listing.php:280
+msgid "Languages spoken"
+msgstr ""
+
+#: admin/views/listing.php:294
+msgid "Tick everything your property offers. These appear on your website and help guests find you."
+msgstr ""
+
+#: admin/views/listing.php:313
+msgid "Your custom amenities"
+msgstr ""
+
+#: admin/views/listing.php:325
+msgid "Add a custom amenity"
+msgstr ""
+
+#: admin/views/listing.php:336
+msgid "e.g. Wine cellar"
+msgstr ""
+
+#: admin/views/listing.php:340
+msgid "Category"
+msgstr ""
+
+#: admin/views/listing.php:348
+msgid "Enter the name in each language (the default language, marked *, is required). Custom amenities show with a + icon. Save to apply, then tick them above."
+msgstr ""
+
+#: admin/views/listing.php:353
+msgid "Save property"
+msgstr ""
+
+#: admin/views/rates.php:29
+msgid "Per person, per night"
+msgstr ""
+
+#: admin/views/rates.php:30
+msgid "Percentage of accommodation"
+msgstr ""
+
+#: admin/views/rates.php:34
+msgid "Accommodation"
+msgstr ""
+
+#: admin/views/rates.php:35
+#: admin/views/rates.php:79
+msgid "Cleaning fee"
+msgstr ""
+
+#: admin/views/rates.php:36
+msgid "Extra guests"
+msgstr ""
+
+#: admin/views/rates.php:37
+#: admin/views/rates.php:135
+msgid "Tourist tax"
+msgstr ""
+
+#: admin/views/rates.php:41
+msgid "Pricing settings saved."
+msgstr ""
+
+#: admin/views/rates.php:42
+msgid "Season added."
+msgstr ""
+
+#: admin/views/rates.php:43
+msgid "Season deleted."
+msgstr ""
+
+#: admin/views/rates.php:55
+msgid "The season needs a valid start and end date (end on or after start)."
+msgstr ""
+
+#: admin/views/rates.php:63
+msgid "Base pricing"
+msgstr ""
+
+#: admin/views/rates.php:66
+msgid "Currency (ISO code)"
+msgstr ""
+
+#: admin/views/rates.php:70
+msgid "Price per night"
+msgstr ""
+
+#: admin/views/rates.php:74
+msgid "Weekend price per night"
+msgstr ""
+
+#: admin/views/rates.php:76
+msgid "Leave at 0 to use the nightly price every day."
+msgstr ""
+
+#: admin/views/rates.php:85
+msgid "Weekend days"
+msgstr ""
+
+#: admin/views/rates.php:98
+msgid "Stay &amp; guests"
+msgstr ""
+
+#: admin/views/rates.php:101
+msgid "Minimum nights"
+msgstr ""
+
+#: admin/views/rates.php:105
+msgid "Maximum nights (0 = no limit)"
+msgstr ""
+
+#: admin/views/rates.php:109
+msgid "Guests included in the price"
+msgstr ""
+
+#: admin/views/rates.php:113
+msgid "Extra guest fee (per guest, per night)"
+msgstr ""
+
+#: admin/views/rates.php:120
+msgid "Length-of-stay discounts"
+msgstr ""
+
+#: admin/views/rates.php:121
+msgid "Reward longer stays with an automatic discount on the accommodation (0 = off). The monthly discount applies from 28 nights and takes precedence over the weekly one from 7 nights."
+msgstr ""
+
+#: admin/views/rates.php:124
+msgid "Weekly discount (7+ nights) %"
+msgstr ""
+
+#: admin/views/rates.php:128
+msgid "Monthly discount (28+ nights) %"
+msgstr ""
+
+#: admin/views/rates.php:138
+msgid "Mode"
+msgstr ""
+
+#: admin/views/rates.php:146
+msgid "Value (amount per person/night, or whole %)"
+msgstr ""
+
+#: admin/views/rates.php:154
+msgid "Choose how guests pay when they book online (requires Stripe under Payments)."
+msgstr ""
+
+#: admin/views/rates.php:161
+msgid "Pay in full"
+msgstr ""
+
+#: admin/views/rates.php:162
+msgid "No online payment (booking requests)"
+msgstr ""
+
+#: admin/views/rates.php:167
+#: admin/views/settings-payments.php:57
+#: admin/views/settings-payments.php:79
+msgid "To accept online payments, you must first set up your Stripe account — see the Help for details."
+msgstr ""
+
+#: admin/views/rates.php:168
+#: admin/views/settings-payments.php:58
+msgid "Open the Help"
+msgstr ""
+
+#: admin/views/rates.php:173
+msgid "Payment mode"
+msgstr ""
+
+#: admin/views/rates.php:184
+msgid "Cancellation"
+msgstr ""
+
+#: admin/views/rates.php:185
+msgid "Reassure guests with a free-cancellation guarantee shown next to the price."
+msgstr ""
+
+#: admin/views/rates.php:188
+msgid "Offer free cancellation"
+msgstr ""
+
+#: admin/views/rates.php:189
+msgid "When the stay is paid in full online, a “free cancellation until …” line is shown with the price, with the deadline figured from the chosen check-in. (Refunds stay manual — you issue them from your Stripe dashboard.)"
+msgstr ""
+
+#: admin/views/rates.php:194
+msgid "Free cancellation up to (days before check-in)"
+msgstr ""
+
+#: admin/views/rates.php:202
+msgid "Seasons"
+msgstr ""
+
+#: admin/views/rates.php:203
+msgid "A season overrides the nightly price (and optionally the minimum nights) for a date range. Highest priority wins when ranges overlap."
+msgstr ""
+
+#: admin/views/rates.php:206
+msgid "No seasons yet."
+msgstr ""
+
+#: admin/views/rates.php:214
+#: admin/views/rates.php:261
+msgid "Price / night"
+msgstr ""
+
+#: admin/views/rates.php:215
+msgid "Min nights"
+msgstr ""
+
+#: admin/views/rates.php:216
+#: admin/views/rates.php:269
+msgid "Priority"
+msgstr ""
+
+#: admin/views/rates.php:230
+msgid "Delete this season?"
+msgstr ""
+
+#: admin/views/rates.php:234
+#: admin/views/reservations.php:109
+#: admin/views/reviews.php:93
+msgid "Delete"
+msgstr ""
+
+#: admin/views/rates.php:246
+msgid "Add a season"
+msgstr ""
+
+#: admin/views/rates.php:265
+msgid "Min nights (0 = base)"
+msgstr ""
+
+#: admin/views/rates.php:273
+msgid "Add season"
+msgstr ""
+
+#: admin/views/rates.php:278
+msgid "Quote simulator"
+msgstr ""
+
+#: admin/views/rates.php:291
+#: admin/views/reservations.php:65
+#: includes/class-equarent-sections.php:338
+msgid "Guests"
+msgstr ""
+
+#: admin/views/rates.php:295
+msgid "Simulate"
+msgstr ""
+
+#. translators: %d: required minimum nights.
+#: admin/views/rates.php:304
+#, php-format
+msgid "Minimum stay is %d nights for these dates."
+msgstr ""
+
+#: admin/views/rates.php:306
+msgid "The stay exceeds the maximum number of nights."
+msgstr ""
+
+#: admin/views/rates.php:308
+msgid "Please choose a valid date range (check-out after check-in)."
+msgstr ""
+
+#. translators: %d: number of nights.
+#: admin/views/rates.php:323
+#, php-format
+msgid "(%d night)"
+msgid_plural "(%d nights)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/rates.php:331
+#: admin/views/reservations.php:68
+#: includes/class-equarent-front.php:72
+msgid "Total"
+msgstr ""
+
+#: admin/views/rates.php:344
+msgid "Save pricing"
+msgstr ""
+
+#: admin/views/reservations.php:18
+#: admin/views/reservations.php:25
+#: admin/views/reviews.php:18
+msgid "Pending"
+msgstr ""
+
+#: admin/views/reservations.php:19
+#: admin/views/reservations.php:26
+msgid "Confirmed"
+msgstr ""
+
+#: admin/views/reservations.php:20
+#: admin/views/reservations.php:27
+msgid "Cancelled"
+msgstr ""
+
+#: admin/views/reservations.php:21
+#: admin/views/reservations.php:28
+msgid "Expired"
+msgstr ""
+
+#: admin/views/reservations.php:24
+#: admin/views/reviews.php:22
+msgid "All"
+msgstr ""
+
+#: admin/views/reservations.php:38
+msgid "Reservation cancelled."
+msgstr ""
+
+#: admin/views/reservations.php:40
+msgid "Reservation validated."
+msgstr ""
+
+#: admin/views/reservations.php:42
+msgid "Reservation deleted."
+msgstr ""
+
+#: admin/views/reservations.php:44
+msgid "This reservation is still active. Cancel it first, then you can delete it."
+msgstr ""
+
+#: admin/views/reservations.php:58
+msgid "No reservations yet."
+msgstr ""
+
+#: admin/views/reservations.php:64
+msgid "Dates"
+msgstr ""
+
+#: admin/views/reservations.php:93
+msgid "Validate"
+msgstr ""
+
+#: admin/views/reservations.php:97
+msgid "Cancel this reservation? Its dates will be freed."
+msgstr ""
+
+#: admin/views/reservations.php:105
+msgid "Delete this reservation permanently? This cannot be undone."
+msgstr ""
+
+#: admin/views/reservations.php:125
+msgid "← Previous"
+msgstr ""
+
+#. translators: 1: current page number, 2: total number of pages.
+#: admin/views/reservations.php:130
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: admin/views/reservations.php:134
+msgid "Next →"
+msgstr ""
+
+#: admin/views/reviews.php:19
+msgid "Approved"
+msgstr ""
+
+#: admin/views/reviews.php:20
+msgid "Rejected"
+msgstr ""
+
+#: admin/views/reviews.php:34
+msgid "Review settings saved."
+msgstr ""
+
+#: admin/views/reviews.php:34
+msgid "Reviews updated."
+msgstr ""
+
+#: admin/views/reviews.php:56
+msgid "Moderate reviews before publishing"
+msgstr ""
+
+#: admin/views/reviews.php:57
+msgid "When off, guest reviews are published immediately. When on, they wait for your approval here."
+msgstr ""
+
+#: admin/views/reviews.php:61
+msgid "Save review settings"
+msgstr ""
+
+#: admin/views/reviews.php:64
+msgid "No reviews yet."
+msgstr ""
+
+#: admin/views/reviews.php:69
+#: includes/class-equarent-sections.php:487
+#: includes/class-equarent-sections.php:535
+msgid "Rating"
+msgstr ""
+
+#: admin/views/reviews.php:70
+msgid "Review"
+msgstr ""
+
+#: admin/views/reviews.php:71
+msgid "Author"
+msgstr ""
+
+#: admin/views/reviews.php:91
+msgid "Approve"
+msgstr ""
+
+#: admin/views/reviews.php:92
+msgid "Reject"
+msgstr ""
+
+#: admin/views/reviews.php:96
+msgid "Delete this review?"
+msgstr ""
+
+#: admin/views/seo.php:22
+msgid "SEO settings saved."
+msgstr ""
+
+#: admin/views/seo.php:30
+msgid "Search &amp; social"
+msgstr ""
+
+#: admin/views/seo.php:31
+msgid "These control how your rental page appears in search engines and when shared on social networks. Leave a field blank to fall back to your property name, description and first photo."
+msgstr ""
+
+#: admin/views/seo.php:34
+msgid "Page title"
+msgstr ""
+
+#: admin/views/seo.php:35
+msgid "Defaults to your property name"
+msgstr ""
+
+#: admin/views/seo.php:39
+msgid "Meta description"
+msgstr ""
+
+#: admin/views/seo.php:40
+msgid "Defaults to a trimmed version of your short description"
+msgstr ""
+
+#: admin/views/seo.php:44
+msgid "Social share image (Open Graph / Twitter)"
+msgstr ""
+
+#: admin/views/seo.php:52
+msgid "Social share image"
+msgstr ""
+
+#: admin/views/seo.php:59
+msgid "Ask search engines not to index this page"
+msgstr ""
+
+#: admin/views/seo.php:60
+msgid "Adds a noindex robots tag. Leave off for a public rental site."
+msgstr ""
+
+#: admin/views/seo.php:67
+msgid "Google Search Console"
+msgstr ""
+
+#: admin/views/seo.php:68
+msgid "Optional. This only prints a verification meta tag so Google can confirm you own the site — it sends nothing by itself."
+msgstr ""
+
+#: admin/views/seo.php:70
+msgid "Search Console verification token"
+msgstr ""
+
+#: admin/views/seo.php:72
+msgid "Paste only the token from Google’s “HTML tag” method (the content value), not the whole meta tag."
+msgstr ""
+
+#: admin/views/seo.php:77
+msgid "Save SEO settings"
+msgstr ""
+
+#: admin/views/settings-content.php:10
+msgid "EquaRent can display EquaSuite offers and news — a banner plus an “EquaSuite” page — inside its admin, loaded over HTTPS from marketing.equadev.fr. The only information transmitted is technical and used solely for this feature: the plugin identifier, a content-set key (which set of news/offers to return), the admin display language, and — as with any web request — your site URL (via the WordPress user-agent) and your IP. None of it is stored or used for any unsolicited communication, and the service is purely passive (it only returns content to display). Contacting the server requires your explicit authorisation — a technical opt-in, distinct from any marketing consent, revocable at any time. Off by default: nothing is fetched."
+msgstr ""
+
+#: admin/views/settings-content.php:17
+msgid "EquaSuite content service"
+msgstr ""
+
+#: admin/views/settings-content.php:21
+msgid "Authorise contacting marketing.equadev.fr"
+msgstr ""
+
+#: admin/views/settings-content.php:22
+msgid "Allow EquaRent to contact marketing.equadev.fr to display EquaSuite content. OFF by default. Revocable at any time."
+msgstr ""
+
+#: admin/views/settings-content.php:28
+msgid "Save"
+msgstr ""
+
+#: admin/views/settings-emails.php:24
+msgid "Emails saved."
+msgstr ""
+
+#: admin/views/settings-emails.php:33
+msgid "Sender"
+msgstr ""
+
+#: admin/views/settings-emails.php:34
+msgid "EquaRent sends through WordPress (wp_mail). For reliable, rich HTML delivery, install the free Brevo plugin (or any SMTP plugin) on your site — it will route these emails automatically. Here you only set the “from” identity guests see."
+msgstr ""
+
+#: admin/views/settings-emails.php:37
+msgid "Sender name"
+msgstr ""
+
+#: admin/views/settings-emails.php:41
+msgid "Sender email"
+msgstr ""
+
+#: admin/views/settings-emails.php:48
+msgid "Templates"
+msgstr ""
+
+#: admin/views/settings-emails.php:50
+msgid "Edit each message per language. Available placeholders:"
+msgstr ""
+
+#: admin/views/settings-emails.php:83
+msgid "Subject"
+msgstr ""
+
+#: admin/views/settings-emails.php:87
+msgid "Body (HTML; wrapped in the branded shell)"
+msgstr ""
+
+#: admin/views/settings-emails.php:91
+msgid "Preview"
+msgstr ""
+
+#: admin/views/settings-emails.php:100
+msgid "Save emails"
+msgstr ""
+
+#: admin/views/settings-emails.php:106
+msgid "Email preview"
+msgstr ""
+
+#: admin/views/settings-emails.php:109
+#: includes/class-equarent-front.php:86
+msgid "Close"
+msgstr ""
+
+#: admin/views/settings-general.php:15
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/settings-general.php:23
+msgid "Reservation validation"
+msgstr ""
+
+#: admin/views/settings-general.php:26
+msgid "Require owner validation"
+msgstr ""
+
+#: admin/views/settings-general.php:27
+msgid "When on, each booking stays pending until you validate it in Reservations. When off, bookings are validated automatically (except those awaiting online payment)."
+msgstr ""
+
+#: admin/views/settings-general.php:34
+msgid "Data"
+msgstr ""
+
+#: admin/views/settings-general.php:37
+msgid "Keep my data if the plugin is deleted"
+msgstr ""
+
+#: admin/views/settings-general.php:38
+msgid "Otherwise everything EquaRent created is removed on uninstall — except the encryption-key line (EQUARENT_KEK) in wp-config.php, which you remove by hand if you no longer need it."
+msgstr ""
+
+#: admin/views/settings-general.php:45
+msgid "Review requests"
+msgstr ""
+
+#: admin/views/settings-general.php:48
+msgid "Ask guests for a review after their stay"
+msgstr ""
+
+#: admin/views/settings-general.php:49
+msgid "Sends one automatic email a set number of days after check-out."
+msgstr ""
+
+#: admin/views/settings-general.php:54
+msgid "Days after check-out"
+msgstr ""
+
+#: admin/views/settings-general.php:60
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/settings-languages.php:17
+msgid "Your public site can be served in the built-in languages: French, English, German, Spanish and Portuguese. Enable the ones you use (they can be switched off but not deleted). The default language is the fallback shown when a translation is missing — set it to the language your base content is written in."
+msgstr ""
+
+#: admin/views/settings-languages.php:22
+msgid "Code"
+msgstr ""
+
+#: admin/views/settings-languages.php:24
+#: admin/views/settings-languages.php:36
+msgid "Default"
+msgstr ""
+
+#: admin/views/settings-languages.php:25
+msgid "Active"
+msgstr ""
+
+#: admin/views/settings-languages.php:42
+msgid "Set default"
+msgstr ""
+
+#: admin/views/settings-languages.php:48
+msgid "Always on"
+msgstr ""
+
+#: admin/views/settings-languages.php:55
+msgid "Disable"
+msgstr ""
+
+#: admin/views/settings-languages.php:55
+msgid "Enable"
+msgstr ""
+
+#: admin/views/settings-languages.php:63
+msgid "Translate each language’s interface texts under “Custom texts”, and your property content under each content field."
+msgstr ""
+
+#: admin/views/settings-payments.php:31
+msgid "Payment settings saved."
+msgstr ""
+
+#: admin/views/settings-payments.php:35
+msgid "Your stored payment secrets cannot be read — the encryption key (EQUARENT_KEK) is missing or has changed. Payments are disabled until you restore the key or re-enter the keys."
+msgstr ""
+
+#: admin/views/settings-payments.php:37
+msgid "Add your webhook signing secret below: until it is set, EquaRent cannot confirm payments (incoming webhooks are refused for security)."
+msgstr ""
+
+#: admin/views/settings-payments.php:42
+msgid "Your payment secrets are not encrypted at rest yet."
+msgstr ""
+
+#: admin/views/settings-payments.php:50
+msgid "Ask a network administrator to set the encryption key."
+msgstr ""
+
+#: admin/views/settings-payments.php:68
+msgid "Stripe"
+msgstr ""
+
+#: admin/views/settings-payments.php:70
+#: admin/views/settings-payments.php:72
+msgid "Connection verified"
+msgstr ""
+
+#: admin/views/settings-payments.php:77
+msgid "Online payments are connected and ready."
+msgstr ""
+
+#: admin/views/settings-payments.php:81
+msgid "EquaRent could not reach Stripe when you saved. Your keys may be valid — check your connection and save again to verify."
+msgstr ""
+
+#: admin/views/settings-payments.php:83
+msgid "Enter your Stripe keys to take card payments. Card data never passes through your site — guests pay on Stripe’s hosted checkout."
+msgstr ""
+
+#: admin/views/settings-payments.php:86
+msgid "Publishable key"
+msgstr ""
+
+#: admin/views/settings-payments.php:91
+msgid "Secret key"
+msgstr ""
+
+#: admin/views/settings-payments.php:92
+#: admin/views/settings-payments.php:97
+msgid "Stored — leave blank to keep"
+msgstr ""
+
+#: admin/views/settings-payments.php:96
+msgid "Webhook signing secret"
+msgstr ""
+
+#: admin/views/settings-payments.php:98
+msgid "In Stripe, add a webhook for the event checkout.session.completed pointing at the URL below, then paste its signing secret here."
+msgstr ""
+
+#: admin/views/settings-payments.php:102
+msgid "Your webhook URL"
+msgstr ""
+
+#: admin/views/settings-payments.php:108
+msgid "Save payment settings"
+msgstr ""
+
+#: admin/views/settings-security.php:16
+msgid "Your encryption key is now in wp-config.php. Download your backup below and store it off-site."
+msgstr ""
+
+#: admin/views/settings-security.php:17
+msgid "Encryption key written to wp-config.php. Reload to activate."
+msgstr ""
+
+#: admin/views/settings-security.php:18
+msgid "The imported key is identical to the active key — nothing changed."
+msgstr ""
+
+#: admin/views/settings-security.php:19
+msgid "A key is already configured. Use Restore to change it."
+msgstr ""
+
+#: admin/views/settings-security.php:20
+msgid "Please choose a backup file to import."
+msgstr ""
+
+#: admin/views/settings-security.php:21
+msgid "That file is not a valid EquaRent key backup."
+msgstr ""
+
+#: admin/views/settings-security.php:22
+msgid "Confirmation word incorrect — the key was NOT changed."
+msgstr ""
+
+#: admin/views/settings-security.php:23
+msgid "Please tick the confirmation box before EquaRent can write the key. You can also add the line to wp-config.php yourself."
+msgstr ""
+
+#: admin/views/settings-security.php:24
+msgid "The key could not be read — please generate it again."
+msgstr ""
+
+#: admin/views/settings-security.php:33
+msgid "Encryption key (EQUARENT_KEK)"
+msgstr ""
+
+#: admin/views/settings-security.php:34
+msgid "This key encrypts your payment secrets at rest. It lives only in wp-config.php — never in the database. Keep a backup off-site: if it is lost, encrypted secrets cannot be read."
+msgstr ""
+
+#: admin/views/settings-security.php:37
+msgid "Configured"
+msgstr ""
+
+#: admin/views/settings-security.php:39
+msgid "Not configured"
+msgstr ""
+
+#: admin/views/settings-security.php:43
+msgid "wp-config.php is not writable, so the optional one-click button is unavailable — generating the key will show you the exact line to add to wp-config.php by hand."
+msgstr ""
+
+#: admin/views/settings-security.php:50
+msgid "Generate my encryption key"
+msgstr ""
+
+#: admin/views/settings-security.php:51
+msgid "EquaRent shows you the exact line to add to wp-config.php and where to put it. You can paste it yourself, or let EquaRent add it for you after you confirm — nothing is written to wp-config.php without your explicit go-ahead."
+msgstr ""
+
+#: admin/views/settings-security.php:56
+msgid "Backed up"
+msgstr ""
+
+#. translators: %s: UTC date/time.
+#: admin/views/settings-security.php:57
+#, php-format
+msgid "Last backup: %s UTC."
+msgstr ""
+
+#: admin/views/settings-security.php:59
+msgid "Not backed up"
+msgstr ""
+
+#: admin/views/settings-security.php:59
+msgid "Do this now."
+msgstr ""
+
+#: admin/views/settings-security.php:65
+msgid "Download my key backup"
+msgstr ""
+
+#: admin/views/settings-security.php:70
+msgid "Restore a key from a backup file (.json). If it differs from the active key, a strong confirmation is required."
+msgstr ""
+
+#: admin/views/settings-security.php:75
+msgid "Import key backup"
+msgstr ""
+
+#: admin/views/settings-texts.php:37
+msgid "Override the interface texts shown on your public site, per language. Leave a field empty to keep the built-in wording (shown as a placeholder). The reference English wording is on the left."
+msgstr ""
+
+#: admin/views/settings-texts.php:43
+#: includes/class-equarent-front.php:424
+msgid "Language"
+msgstr ""
+
+#: admin/views/settings-texts.php:47
+msgid "default"
+msgstr ""
+
+#: admin/views/settings-texts.php:51
+msgid "Load"
+msgstr ""
+
+#: admin/views/settings-texts.php:70
+msgid "English (reference)"
+msgstr ""
+
+#. translators: %s: language label.
+#: admin/views/settings-texts.php:71
+#, php-format
+msgid "Text for %s"
+msgstr ""
+
+#: admin/views/settings-texts.php:87
+msgid "Interface"
+msgstr ""
+
+#: admin/views/settings-texts.php:92
+msgid "Amenities & categories"
+msgstr ""
+
+#: admin/views/settings-texts.php:100
+msgid "Save texts"
+msgstr ""
+
+#: admin/views/upgrade.php:16
+msgid "Several properties, each with its own calendar, content and settings."
+msgstr ""
+
+#: admin/views/upgrade.php:17
+msgid "Additional custom front languages."
+msgstr ""
+
+#: admin/views/upgrade.php:18
+msgid "Flexible deposits (a percentage, or a fixed amount per night) and advanced discount rules."
+msgstr ""
+
+#: admin/views/upgrade.php:19
+msgid "Import of reviews from other platforms (Google, Booking.com…), shown with an origin badge."
+msgstr ""
+
+#: admin/views/upgrade.php:20
+msgid "Google Analytics & Ads (gtag) for traffic and ad-campaign conversion tracking."
+msgstr ""
+
+#: admin/views/upgrade.php:21
+msgid "Advanced page-builder blocks for the site layout: HTML, shortcode, and link/anchor button blocks."
+msgstr ""
+
+#: admin/views/upgrade.php:22
+msgid "Per-property iCal calendars, plus two-way channel sync through a channel manager such as Smoobu — syncing bookings and rates as well as the availability that iCal exchanges."
+msgstr ""
+
+#: admin/views/upgrade.php:23
+msgid "Premium section blocks."
+msgstr ""
+
+#: admin/views/upgrade.php:32
+msgid "Upgrade to EquaRent Pro"
+msgstr ""
+
+#: admin/views/upgrade.php:35
+msgid "What EquaRent Pro adds"
+msgstr ""
+
+#: admin/views/upgrade.php:36
+msgid "EquaRent Pro extends the free plugin with the following features:"
+msgstr ""
+
+#: admin/views/upgrade.php:42
+msgid "The button below opens the page where you can get EquaRent Pro and follow the installation steps."
+msgstr ""
+
+#: admin/views/upgrade.php:44
+msgid "Get EquaRent Pro"
+msgstr ""
+
+#: admin/views/upgrade.php:46
+msgid "The free edition stays fully functional — Pro is an optional upgrade, installed separately."
+msgstr ""
+
+#: includes/class-equarent-activator.php:35
+msgid "Rental manager"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:88
+msgid "Wi-Fi"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:89
+msgid "Heating"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:90
+msgid "Air conditioning"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:91
+msgid "Fan"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:92
+msgid "Hot water"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:93
+msgid "Fireplace"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:94
+msgid "Iron"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:95
+msgid "Safe"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:96
+msgid "Air purifier"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:99
+msgid "Kitchen"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:100
+msgid "Kitchenette"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:101
+msgid "Refrigerator"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:102
+msgid "Freezer"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:103
+msgid "Oven"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:104
+msgid "Microwave"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:105
+msgid "Dishwasher"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:106
+msgid "Coffee maker"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:107
+msgid "Kettle"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:108
+msgid "Dishes & cutlery"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:109
+msgid "Dining table"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:110
+msgid "Barbecue"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:111
+msgid "Wine glasses"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:112
+msgid "High chair"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:113
+msgid "Blender"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:116
+msgid "Bathtub"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:117
+msgid "Shower"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:118
+msgid "Hair dryer"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:119
+msgid "Separate toilet"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:120
+msgid "Toiletries"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:121
+msgid "Washing machine"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:122
+msgid "Bidet"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:127
+msgid "Bed linen provided"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:128
+msgid "Wardrobe"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:129
+msgid "Hangers"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:130
+msgid "Travel crib"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:131
+msgid "Blackout curtains"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:134
+msgid "TV"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:135
+msgid "Smart TV"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:136
+msgid "Streaming services"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:137
+msgid "Sound system"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:138
+msgid "Bluetooth speaker"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:139
+msgid "Radio"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:140
+msgid "Books"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:141
+msgid "Board games"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:142
+msgid "Video games"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:143
+msgid "Game console"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:144
+msgid "Piano"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:145
+msgid "Guitar"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:146
+msgid "Puzzles"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:149
+msgid "Garden"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:150
+msgid "Terrace"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:151
+msgid "Balcony"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:152
+msgid "Patio"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:153
+msgid "Outdoor furniture"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:154
+msgid "Outdoor dining area"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:155
+msgid "Sun loungers"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:156
+msgid "Parasol"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:157
+msgid "Barbecue area"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:158
+msgid "Fire pit"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:159
+msgid "Hammock"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:160
+msgid "Outdoor shower"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:163
+msgid "Private pool"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:164
+msgid "Shared pool"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:165
+msgid "Heated pool"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:166
+msgid "Hot tub"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:167
+msgid "Sauna"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:168
+msgid "Jacuzzi"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:169
+msgid "Gym"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:170
+msgid "Spa"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:173
+msgid "Free parking"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:174
+msgid "Paid parking"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:175
+msgid "Garage"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:176
+msgid "EV charger"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:177
+msgid "Elevator"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:178
+msgid "Bike storage"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:179
+msgid "Backup generator"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:180
+msgid "Luggage storage"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:183
+msgid "Crib"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:184
+msgid "Baby bath"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:185
+msgid "Toys"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:186
+msgid "Bottle warmer"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:187
+msgid "Stair gates"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:188
+msgid "Changing table"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:191
+msgid "Self check-in"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:192
+msgid "Keypad entry"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:193
+msgid "Lockbox"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:194
+msgid "Breakfast available"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:195
+msgid "Concierge"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:196
+msgid "Airport shuttle"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:197
+msgid "Housekeeping"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:198
+msgid "Long stays allowed"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:201
+msgid "Smoke alarm"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:202
+msgid "Carbon monoxide alarm"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:203
+msgid "Fire extinguisher"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:204
+msgid "First aid kit"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:205
+msgid "Exterior security cameras"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:206
+msgid "Alarm system"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:209
+msgid "Step-free access"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:210
+msgid "Wide doorway"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:211
+msgid "Ground-floor bedroom"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:212
+msgid "Accessible parking"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:215
+msgid "Beachfront"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:216
+msgid "Sea view"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:217
+msgid "Lake view"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:218
+msgid "Mountain view"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:219
+msgid "Ski-in/ski-out"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:220
+msgid "City center"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:221
+msgid "Countryside"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:222
+msgid "Near the port"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:225
+msgid "Dedicated workspace"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:226
+msgid "External monitor"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:227
+msgid "Printer"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:228
+msgid "Desk lamp"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:231
+#: includes/class-equarent-sections.php:590
+msgid "Pets allowed"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:232
+msgid "Dog friendly"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:233
+msgid "Cat friendly"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:234
+msgid "Fenced yard"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:237
+msgid "Smoking allowed"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:238
+msgid "Non-smoking"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:246
+msgid "Essentials"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:247
+msgid "Kitchen & dining"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:248
+msgid "Bathroom"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:249
+msgid "Bedroom & laundry"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:250
+msgid "Entertainment"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:251
+msgid "Outdoor"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:252
+msgid "Pool & wellness"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:253
+msgid "Parking & facilities"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:254
+msgid "Family"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:255
+msgid "Services"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:256
+msgid "Safety"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:257
+msgid "Accessibility"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:259
+msgid "Work"
+msgstr ""
+
+#: includes/class-equarent-amenities.php:261
+msgid "Smoking"
+msgstr ""
+
+#: includes/class-equarent-channels.php:49
+msgid "Every 15 minutes"
+msgstr ""
+
+#: includes/class-equarent-channels.php:50
+msgid "Hourly (recommended)"
+msgstr ""
+
+#: includes/class-equarent-channels.php:51
+msgid "Every 3 hours"
+msgstr ""
+
+#: includes/class-equarent-channels.php:52
+msgid "Every 6 hours"
+msgstr ""
+
+#: includes/class-equarent-channels.php:53
+msgid "Once a day"
+msgstr ""
+
+#. translators: %s: channel label.
+#: includes/class-equarent-channels.php:236
+#, php-format
+msgid "EquaRent: calendar sync failing for %s"
+msgstr ""
+
+#. translators: 1: channel label, 2: number of attempts.
+#: includes/class-equarent-channels.php:238
+#, php-format
+msgid "The calendar feed \"%1$s\" has failed to sync %2$d times in a row. Please check the feed URL in EquaRent → Channels."
+msgstr ""
+
+#: includes/class-equarent-content.php:72
+msgid "EquaSuite presentation unavailable right now."
+msgstr ""
+
+#: includes/class-equarent-content.php:170
+#: includes/class-equarent-content.php:211
+msgid "Hide"
+msgstr ""
+
+#: includes/class-equarent-content.php:209
+msgid "Thank you for installing EquaRent. Would you like to display EquaSuite offers and news here?"
+msgstr ""
+
+#: includes/class-equarent-content.php:210
+msgid "Yes"
+msgstr ""
+
+#: includes/class-equarent-content.php:215
+msgid "If enabled, EquaRent loads news and offers from marketing.equadev.fr, sending the plugin identifier, a content-set key, your admin display language, and — as with any web request — your site URL and IP address. It stays off until you choose Yes, and is revocable anytime in Settings → EquaSuite."
+msgstr ""
+
+#: includes/class-equarent-content.php:266
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:25
+msgid "Request received (to guest)"
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:26
+msgid "New request (to owner)"
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:27
+msgid "Booking confirmed (to guest)"
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:28
+msgid "Booking confirmed (to owner)"
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:29
+msgid "Booking cancelled (to guest)"
+msgstr ""
+
+#: includes/class-equarent-email-templates.php:30
+msgid "Review request (to guest)"
+msgstr ""
+
+#: includes/class-equarent-front.php:68
+msgid "Please choose valid dates."
+msgstr ""
+
+#: includes/class-equarent-front.php:69
+msgid "The minimum stay is not met for these dates."
+msgstr ""
+
+#: includes/class-equarent-front.php:70
+msgid "Sorry, those dates are no longer available."
+msgstr ""
+
+#: includes/class-equarent-front.php:71
+msgid "Please enter your name and a valid email."
+msgstr ""
+
+#: includes/class-equarent-front.php:73
+#: includes/class-equarent-front.php:399
+msgid "Book"
+msgstr ""
+
+#: includes/class-equarent-front.php:74
+msgid "Book and pay"
+msgstr ""
+
+#. translators: %s: the date until which a free cancellation is possible.
+#: includes/class-equarent-front.php:76
+#, php-format
+msgid "Free cancellation until %s"
+msgstr ""
+
+#: includes/class-equarent-front.php:77
+#: includes/class-equarent-sections.php:198
+#: includes/class-equarent-sections.php:361
+msgid "Check availability"
+msgstr ""
+
+#: includes/class-equarent-front.php:78
+msgid "Thank you! Your booking reference is"
+msgstr ""
+
+#: includes/class-equarent-front.php:79
+msgid "We have recorded your request and will be in touch shortly."
+msgstr ""
+
+#: includes/class-equarent-front.php:80
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-equarent-front.php:81
+msgid "Thank you! Your review will appear once approved."
+msgstr ""
+
+#: includes/class-equarent-front.php:82
+msgid "Please add your name, a rating and a few words."
+msgstr ""
+
+#: includes/class-equarent-front.php:83
+msgid "Please tick the consent box to publish your review."
+msgstr ""
+
+#: includes/class-equarent-front.php:84
+msgid "Please accept the data-processing consent to continue."
+msgstr ""
+
+#: includes/class-equarent-front.php:85
+msgid "Please accept the booking and rental conditions to continue."
+msgstr ""
+
+#: includes/class-equarent-front.php:87
+#: includes/class-equarent-sections.php:224
+msgid "Previous"
+msgstr ""
+
+#: includes/class-equarent-front.php:88
+#: includes/class-equarent-sections.php:225
+msgid "Next"
+msgstr ""
+
+#: includes/class-equarent-front.php:89
+msgid "Map"
+msgstr ""
+
+#: includes/class-equarent-front.php:184
+msgid "Home"
+msgstr ""
+
+#: includes/class-equarent-front.php:332
+msgid "Back"
+msgstr ""
+
+#: includes/class-equarent-legal.php:139
+msgid "Untitled page"
+msgstr ""
+
+#: includes/class-equarent-reviews.php:44
+msgid "A guest"
+msgstr ""
+
+#: includes/class-equarent-sections.php:47
+msgid "Hero"
+msgstr ""
+
+#: includes/class-equarent-sections.php:48
+msgid "Photo gallery"
+msgstr ""
+
+#: includes/class-equarent-sections.php:49
+msgid "Key facts"
+msgstr ""
+
+#: includes/class-equarent-sections.php:50
+msgid "About"
+msgstr ""
+
+#: includes/class-equarent-sections.php:52
+msgid "Booking"
+msgstr ""
+
+#: includes/class-equarent-sections.php:53
+#: includes/class-equarent-sections.php:436
+#: includes/class-equarent-sections.php:456
+msgid "Guest reviews"
+msgstr ""
+
+#: includes/class-equarent-sections.php:55
+#: includes/class-equarent-sections.php:595
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-equarent-sections.php:56
+msgid "Host / contact"
+msgstr ""
+
+#: includes/class-equarent-sections.php:57
+msgid "Reviews — full list"
+msgstr ""
+
+#: includes/class-equarent-sections.php:58
+msgid "Review — collection form"
+msgstr ""
+
+#: includes/class-equarent-sections.php:60
+msgid "Spacer"
+msgstr ""
+
+#: includes/class-equarent-sections.php:61
+msgid "Separator"
+msgstr ""
+
+#: includes/class-equarent-sections.php:219
+msgid "View full screen"
+msgstr ""
+
+#. translators: %d: number of guests.
+#: includes/class-equarent-sections.php:237
+#, php-format
+msgid "%d guest"
+msgid_plural "%d guests"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of bedrooms.
+#: includes/class-equarent-sections.php:241
+#, php-format
+msgid "%d bedroom"
+msgid_plural "%d bedrooms"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of bathrooms.
+#: includes/class-equarent-sections.php:245
+#, php-format
+msgid "%d bathroom"
+msgid_plural "%d bathrooms"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: surface in square metres.
+#: includes/class-equarent-sections.php:249
+#, php-format
+msgid "%d m²"
+msgstr ""
+
+#: includes/class-equarent-sections.php:264
+#: includes/class-equarent-sections.php:271
+msgid "About this place"
+msgstr ""
+
+#: includes/class-equarent-sections.php:299
+msgid "Availability &amp; booking"
+msgstr ""
+
+#: includes/class-equarent-sections.php:302
+msgid "per night"
+msgstr ""
+
+#. translators: %d: minimum number of nights.
+#: includes/class-equarent-sections.php:306
+#, php-format
+msgid "Minimum stay: %d night"
+msgid_plural "Minimum stay: %d nights"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-equarent-sections.php:311
+msgid "No payment required — send a booking request and the host will confirm."
+msgstr ""
+
+#: includes/class-equarent-sections.php:313
+msgid "Payment in full at booking."
+msgstr ""
+
+#: includes/class-equarent-sections.php:332
+msgid "Unavailable"
+msgstr ""
+
+#: includes/class-equarent-sections.php:333
+msgid "Previous month"
+msgstr ""
+
+#: includes/class-equarent-sections.php:334
+msgid "Next month"
+msgstr ""
+
+#: includes/class-equarent-sections.php:343
+msgid "Your name"
+msgstr ""
+
+#: includes/class-equarent-sections.php:344
+msgid "Email"
+msgstr ""
+
+#: includes/class-equarent-sections.php:345
+msgid "Phone"
+msgstr ""
+
+#: includes/class-equarent-sections.php:347
+msgid "Message (optional)"
+msgstr ""
+
+#: includes/class-equarent-sections.php:351
+msgid "I agree to share the data above so that my booking can be processed and to receive the host's communications strictly related to the booked stay."
+msgstr ""
+
+#. translators: 1: the phrase "booking and rental conditions", 2: the phrase "site general terms".
+#: includes/class-equarent-sections.php:354
+#, php-format
+msgid "I have read and accept the %1$s and the %2$s."
+msgstr ""
+
+#: includes/class-equarent-sections.php:355
+msgid "booking and rental conditions"
+msgstr ""
+
+#: includes/class-equarent-sections.php:356
+msgid "site general terms"
+msgstr ""
+
+#. translators: %d: number of reviews.
+#: includes/class-equarent-sections.php:427
+#, php-format
+msgid "(%d review)"
+msgid_plural "(%d reviews)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-equarent-sections.php:523
+#: includes/class-equarent-sections.php:530
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-equarent-sections.php:524
+msgid "Reviews are collected through the personal link we email you after your stay."
+msgstr ""
+
+#: includes/class-equarent-sections.php:527
+msgid "I consent to my review being published on this website for promotional purposes. I have been informed of the privacy policy and I have a right to access, amend and delete this published review on simple request to the site owner."
+msgstr ""
+
+#: includes/class-equarent-sections.php:533
+msgid "Your stay"
+msgstr ""
+
+#: includes/class-equarent-sections.php:537
+msgid "First name"
+msgstr ""
+
+#: includes/class-equarent-sections.php:540
+msgid "Show my first name in my review"
+msgstr ""
+
+#: includes/class-equarent-sections.php:541
+msgid "Your review"
+msgstr ""
+
+#: includes/class-equarent-sections.php:546
+msgid "Send"
+msgstr ""
+
+#: includes/class-equarent-sections.php:553
+msgid "Where you will be"
+msgstr ""
+
+#: includes/class-equarent-sections.php:568
+msgid "Load the map"
+msgstr ""
+
+#: includes/class-equarent-sections.php:569
+msgid "The map is loaded from OpenStreetMap only when you click."
+msgstr ""
+
+#. translators: %s: time, e.g. 16:00.
+#: includes/class-equarent-sections.php:581
+#, php-format
+msgid "Check-in from %s"
+msgstr ""
+
+#. translators: %s: time, e.g. 11:00.
+#: includes/class-equarent-sections.php:585
+#, php-format
+msgid "Check-out by %s"
+msgstr ""
+
+#: includes/class-equarent-sections.php:588
+msgid "Pets are not allowed"
+msgstr ""
+
+#: includes/class-equarent-sections.php:589
+msgid "Pets on request"
+msgstr ""
+
+#: includes/class-equarent-sections.php:625
+msgid "Your host"
+msgstr ""
+
+#. translators: %s: booking reference.
+#: includes/class-equarent-stripe.php:219
+#, php-format
+msgid "Booking %s"
+msgstr ""

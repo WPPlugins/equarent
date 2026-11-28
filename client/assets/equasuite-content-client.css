@@ -1,0 +1,60 @@
+/**
+ * EquaSuite Content Client — banner + showcase display, visually NEUTRAL so it
+ * blends into any host plugin's admin. Occupies real height only when content
+ * exists (no reserved empty zone). Animations: deploy (nothing → content),
+ * crossfade (fresh → fresh), collapse (content → empty). All colours degrade to
+ * WordPress-admin-neutral defaults; a host may override the --equasuite-cc-* vars.
+ */
+
+.equasuite-cc-banner {
+	overflow: hidden;
+	max-height: 0;
+	opacity: 0;
+	margin: 0;
+	transition: max-height var(--equasuite-cc-anim-dur, 220ms) var(--equasuite-cc-anim-ease, ease-in-out), opacity var(--equasuite-cc-anim-dur, 220ms) var(--equasuite-cc-anim-ease, ease-in-out), margin var(--equasuite-cc-anim-dur, 220ms) var(--equasuite-cc-anim-ease, ease-in-out);
+}
+.equasuite-cc-banner.is-shown {
+	max-height: 600px;
+	opacity: 1;
+	margin: 0 0 16px;
+}
+.equasuite-cc-banner__inner {
+	background: var(--equasuite-cc-surface, #fff);
+	border: 1px solid var(--equasuite-cc-border, #dcdcde);
+	border-left: 4px solid var(--equasuite-cc-accent, #2271b1);
+	border-radius: var(--equasuite-cc-radius, 4px);
+	padding: 14px 18px;
+	box-shadow: var(--equasuite-cc-shadow, 0 1px 1px rgba(0, 0, 0, .04));
+}
+.equasuite-cc-banner__inner.is-fading { opacity: 0; transition: opacity var(--equasuite-cc-anim-dur, 220ms) var(--equasuite-cc-anim-ease, ease-in-out); }
+.equasuite-cc-banner__inner img { max-width: 100%; height: auto; }
+
+/* Showcase page */
+.equasuite-cc-showcase { min-height: 160px; position: relative; }
+.equasuite-cc-showcase__body img { max-width: 100%; height: auto; }
+.equasuite-cc-showcase__clock {
+	display: none;
+	width: 26px; height: 26px;
+	border: 3px solid var(--equasuite-cc-border, #dcdcde);
+	border-top-color: var(--equasuite-cc-accent, #2271b1);
+	border-radius: 50%;
+	margin: 40px auto;
+	animation: equasuite-cc-spin 0.9s linear infinite;
+}
+.equasuite-cc-showcase.is-loading .equasuite-cc-showcase__clock { display: block; }
+.equasuite-cc-showcase.is-loading .equasuite-cc-showcase__body { display: none; }
+.equasuite-cc-showcase__fallback {
+	text-align: center;
+	color: var(--equasuite-cc-text-soft, #646970);
+	font-size: 14px;
+	padding: 40px 20px;
+}
+.equasuite-cc-showcase__fallback::before { content: "\25CC"; display: block; font-size: 28px; color: var(--equasuite-cc-text-faint, #8c8f94); margin-bottom: 10px; }
+
+@keyframes equasuite-cc-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+	.equasuite-cc-banner { transition: none; }
+	.equasuite-cc-banner__inner.is-fading { transition: none; }
+	.equasuite-cc-showcase__clock { animation-duration: 0s; }
+}
